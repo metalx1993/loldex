@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-  last_synced: '2026-11-16'
+  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+  last_synced: '2026-11-23'
 attack_techniques:
 - T1027.013
 opsec:
@@ -88,15 +88,15 @@ source_data:
         \ '@hexacorn'\n  - Person: SomeTestLeper\n    Handle: '@SomeTestLeper'\n"
       document_sha256: sha256:9e10c346f9f2669ac96f4b1effd6f1701bdd989fde73fcc7fef2f43e9e9de3c4
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Certutil/
-    upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-    last_synced: '2026-11-16'
+    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+    last_synced: '2026-11-23'
 enrichment:
   capabilities:
   - value: encode
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   phases:
@@ -104,7 +104,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   attack_techniques:
@@ -112,7 +112,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   privilege_required:
@@ -120,12 +120,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-16'
+  projected_at: '2026-11-23'
   source_hashes:
-    LOLBAS: sha256:25fec275cb167873163799132502466bb802712a6879ff14dbc38cb026bc8a1f
+    LOLBAS: sha256:b54d2124c87745cb0469a0729b95affa6d78b03aca9c1445d5d0c0efe6726326

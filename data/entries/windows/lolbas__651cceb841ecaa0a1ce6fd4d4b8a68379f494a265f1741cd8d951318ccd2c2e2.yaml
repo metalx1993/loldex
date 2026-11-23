@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-  last_synced: '2026-11-16'
+  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+  last_synced: '2026-11-23'
 attack_techniques:
 - T1127
 opsec:
@@ -58,15 +58,15 @@ source_data:
         \ Eldad\n    Handle: '@AvihayEldad'\n"
       document_sha256: sha256:6e3a207e1528fa3536af203e1dbf327a2decd8e6d49a152c9a7df81da95922ae
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/VsLaunchBrowser/
-    upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-    last_synced: '2026-11-16'
+    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+    last_synced: '2026-11-23'
 enrichment:
   capabilities:
   - value: command-execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   phases:
@@ -74,7 +74,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   attack_techniques:
@@ -82,7 +82,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   privilege_required:
@@ -90,12 +90,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-16'
+  projected_at: '2026-11-23'
   source_hashes:
-    LOLBAS: sha256:b9ee7ce4a4c7fa966c8e6607816f3d48bc6ca4f6b19cdd9cbf619bdc81ee41be
+    LOLBAS: sha256:3596a221443d80494f59c3a4293beec83ee85cd1eb9ebba0d112145071f49b40

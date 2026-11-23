@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-  last_synced: '2026-11-16'
+  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+  last_synced: '2026-11-23'
 attack_techniques:
 - T1218
 opsec:
@@ -68,15 +68,15 @@ source_data:
         \ harr0ey\n    Handle: '@harr0ey'\n  - Person: Wade Hickey\n    Handle: '@notwhickey'\n"
       document_sha256: sha256:ce8a757c4f4f467187cf34df396ecf6d1f964a2e2f63aa78724fb92ae1120ed2
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Xwizard/
-    upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-    last_synced: '2026-11-16'
+    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+    last_synced: '2026-11-23'
 enrichment:
   capabilities:
   - value: command-execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   phases:
@@ -84,7 +84,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   attack_techniques:
@@ -92,7 +92,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   privilege_required:
@@ -100,12 +100,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-16'
+  projected_at: '2026-11-23'
   source_hashes:
-    LOLBAS: sha256:c652753b66e1766617747309dc47e32eced04ce2ffe7b90b38797b164ec262cb
+    LOLBAS: sha256:ef6b80d47cae2f8395e2cbb26a64bc7e7dd15181a5332ab84d2413364c03d7b6

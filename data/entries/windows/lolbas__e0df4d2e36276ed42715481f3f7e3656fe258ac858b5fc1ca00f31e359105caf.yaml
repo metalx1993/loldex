@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-  last_synced: '2026-11-16'
+  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+  last_synced: '2026-11-23'
 attack_techniques:
 - T1202
 opsec:
@@ -55,24 +55,47 @@ source_data:
         \ be turned into `\\\\`).\n    Usecase: Performs indirect execution of a specified DLL from a\
         \ remote share, can be used for defense evasion.\n    Category: Execute\n    Privileges: User\n\
         \    MitreID: T1202\n    OperatingSystem: Windows 10, Windows 11\n    Tags:\n      - Execute:\
-        \ DLL\n      - Execute: Remote\nFull_Path:\n  - Path: c:\\windows\\system32\\OpenSSH\\ssh.exe\n\
-        Code_Sample:\n  - Code: https://gist.github.com/screetsec/97d90750bfb058eb0b49c5374cdc0ac9\nDetection:\n\
-        \  - Sigma: https://github.com/SigmaHQ/sigma/blob/c04bef2fbbe8beff6c7620d5d7ea6872dbe7acba/rules/windows/process_creation/proc_creation_win_lolbin_ssh.yml\n\
+        \ DLL\n      - Execute: Remote\n  - Command: ssh.exe -o \"StrictHostKeyChecking=no\" -o \"PermitLocalCommand=yes\"\
+        \ -o \"LocalCommand={CMD}\" user@host\n    Description: Executes a local command via the `LocalCommand`\
+        \ option (enabled by `PermitLocalCommand=yes`) after the SSH session is successfully established\
+        \ and authenticated.\n    Usecase: Performs execution of specified file, can be used as a defensive\
+        \ evasion.\n    Category: Execute\n    Privileges: User\n    MitreID: T1202\n    OperatingSystem:\
+        \ Windows 10, Windows 11, Windows Server 2019, Windows Server 2022\n    Tags:\n      - Execute:\
+        \ CMD\n  - Command: ssh.exe -o \"StrictHostKeyChecking=no\" -o \"KnownHostsCommand=C:\\Windows\\\
+        System32\\cmd.exe /c {CMD}\" win@github.com\n    Description: Executes a local command through\
+        \ the `KnownHostsCommand` option, which OpenSSH invokes to retrieve host keys during key exchange\
+        \ prior to user authentication. Does not require `PermitLocalCommand` and executes before authentication\
+        \ completes.\n    Usecase: Performs execution of specified file, can be used as a defensive evasion.\n\
+        \    Category: Execute\n    Privileges: User\n    MitreID: T1202\n    OperatingSystem: Windows\
+        \ 10, Windows 11, Windows Server 2019, Windows Server 2022\n    Tags:\n      - Execute: CMD\n\
+        Full_Path:\n  - Path: c:\\windows\\system32\\OpenSSH\\ssh.exe\nCode_Sample:\n  - Code: https://gist.github.com/screetsec/97d90750bfb058eb0b49c5374cdc0ac9\n\
+        Detection:\n  - Sigma: https://github.com/SigmaHQ/sigma/blob/c04bef2fbbe8beff6c7620d5d7ea6872dbe7acba/rules/windows/process_creation/proc_creation_win_lolbin_ssh.yml\n\
         \  - IOC: Event ID 4624 with process name C:\\Windows\\System32\\OpenSSH\\sshd.exe.\n  - IOC:\
-        \ command line arguments specifying execution.\nResources:\n  - Link: https://gtfobins.github.io/gtfobins/ssh/\n\
-        \  - Link: https://gist.github.com/screetsec/97d90750bfb058eb0b49c5374cdc0ac9\nAcknowledgement:\n\
-        \  - Person: Akshat Pradhan\n  - Person: Felix Boulet\n  - Person: Edo Maland\n"
-      document_sha256: sha256:e7a2e030fc73b1d42136e4968de34f201807a280412d5955d95e985a98f6701f
+        \ command line arguments specifying execution.\n  - IOC: ssh.exe process creation containing PermitLocalCommand\
+        \ or LocalCommand in command line arguments (note that options loaded from an SSH config file\
+        \ via -F or the default %USERPROFILE%\\.ssh\\config do not appear on the ssh.exe command line).\n\
+        \  - IOC: ssh.exe spawning a child process such as cmd.exe, powershell.exe, msiexec.exe or rundll32.exe.\
+        \ LocalCommand executes through cmd.exe (ssh.exe spawns cmd.exe which spawns the payload). This\
+        \ parent-child relationship also catches config-file (-F) variants where execution flags are absent\
+        \ from the command line.\n  - IOC: ssh.exe process creation containing KnownHostsCommand in command\
+        \ line arguments (note that options loaded from an SSH config file via -F or the default %USERPROFILE%\\\
+        .ssh\\config do not appear on the ssh.exe command line).\n  - IOC: ssh.exe spawning a child process\
+        \ such as cmd.exe or powershell.exe during SSH key exchange prior to user authentication.\nResources:\n\
+        \  - Link: https://gtfobins.github.io/gtfobins/ssh/\n  - Link: https://gist.github.com/screetsec/97d90750bfb058eb0b49c5374cdc0ac9\n\
+        \  - Link: https://www.microsoft.com/en-us/security/blog/2026/09/29/star-blizzard-refines-phishing-and-malware-delivery-with-the-redflick-technique/\n\
+        Acknowledgement:\n  - Person: Akshat Pradhan\n  - Person: Felix Boulet\n  - Person: Edo Maland\n\
+        \  - Person: Will Dormann\n    Handle: '@wdormann'\n  - Person: Yared Henriquez\n    Handle: '@DevCop95'\n"
+      document_sha256: sha256:75d1341cf6feb9985cb52ef41087c3a5669be4d5c6cc876e563363d497411be6
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Ssh/
-    upstream_version: 2056cb7662509dc998fc6ce79636aec4e6c0397f
-    last_synced: '2026-11-16'
+    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
+    last_synced: '2026-11-23'
 enrichment:
   capabilities:
   - value: command-execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   phases:
@@ -80,7 +103,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   attack_techniques:
@@ -88,7 +111,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
   privilege_required:
@@ -96,12 +119,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@2056cb7662509dc998fc6ce79636aec4e6c0397f
+      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-16'
+  projected_at: '2026-11-23'
   source_hashes:
-    LOLBAS: sha256:afa421a541b463f9bf7e1376071f0032a45b95b8a295d9b6e7850cf70bc93884
+    LOLBAS: sha256:4e38b5f0ba07895dabf6905f9d9270931782498cca537ffe3b6dc4e31631c16f
