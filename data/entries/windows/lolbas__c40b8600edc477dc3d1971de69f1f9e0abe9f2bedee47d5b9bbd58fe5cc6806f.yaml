@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218
 opsec:
@@ -54,7 +54,7 @@ source_data:
       document_sha256: sha256:5f92ed2bc3c6658460a152c077b50bb341665730404745050f86cef069e0b874
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Pcwrun/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -91,6 +91,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:b028f02a2c2f09c5bce486aa19137ff308251f0918937a853b0fcd4d178a74a4

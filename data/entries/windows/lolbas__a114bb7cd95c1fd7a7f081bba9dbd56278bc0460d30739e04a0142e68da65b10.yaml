@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -70,7 +70,7 @@ source_data:
       document_sha256: sha256:ce8a757c4f4f467187cf34df396ecf6d1f964a2e2f63aa78724fb92ae1120ed2
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Xwizard/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -107,6 +107,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:db83eac5680cb1ca1b9f4c0f0d2c2d484738c0a982f621e50a4df00efd82fab1

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1202
 opsec:
@@ -47,7 +47,7 @@ source_data:
       document_sha256: sha256:f37d8f8633a2fa7206ac42e4539cf54671be4fa96f614b8d934853fb34d85997
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/winfile/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -84,6 +84,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:76a767977f808d96778e7234002c2014288926379f6cca47b02ec4fa1dd78b94

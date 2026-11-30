@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 aliases:
 - aspnet_compiler
 attack_techniques:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:b158744a8080a2125f0182a7980c54333e1bebd948d2b9d070b5d93c4588c75e
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Aspnet_Compiler/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -101,6 +101,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:0567dc4fc9696395a83122e4e690c6f6b9c55aeada276fbd77840e89ae7a3476

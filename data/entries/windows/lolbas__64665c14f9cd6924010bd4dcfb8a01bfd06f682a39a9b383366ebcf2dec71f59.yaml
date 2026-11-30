@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -61,7 +61,7 @@ source_data:
       document_sha256: sha256:2babc4b5c42ae644e452dc4ad2a91843cf2513cb1936f4f9666174c36664e8c4
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Msedge/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -98,6 +98,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:367d0ad0363def20da9bda049d6250808e01352948e4d0279fd2d597b66b8bf6

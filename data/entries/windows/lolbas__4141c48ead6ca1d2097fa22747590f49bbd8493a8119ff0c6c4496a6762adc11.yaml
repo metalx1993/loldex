@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218
 opsec:
@@ -55,7 +55,7 @@ source_data:
       document_sha256: sha256:a15fd371c1546ace7f088faa7c16a0b6dc04773ee5efcba6aa49d22de8cee604
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Runonce/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -92,6 +92,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:ad8fb0836b94546a56b8fcd33c7ca8bd7e6af72350094c2f412145259b0f15b3

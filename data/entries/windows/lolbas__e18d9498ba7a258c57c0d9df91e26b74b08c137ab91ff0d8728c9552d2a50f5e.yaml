@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218
 opsec:
@@ -72,7 +72,7 @@ source_data:
       document_sha256: sha256:e43fb0e9f1cd9ca47455094695a8f49b80cf1d2d9f25a38ee7d6cef784136d51
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Squirrel/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -116,6 +116,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:7d0b313823e6f1f301e4d11a6c84c6b96ebb651c2b746ad5ca11b475ffbb5d81

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218
 opsec:
@@ -63,7 +63,7 @@ source_data:
       document_sha256: sha256:7715616225c04da15263c3ad1c70ae2947f902ee899d6b649d4da55bb6d6dd49
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Provlaunch/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -100,6 +100,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:e3368643cb084b49119d35d7149cfaf5f33fc442f3b70455076fba13802aabea

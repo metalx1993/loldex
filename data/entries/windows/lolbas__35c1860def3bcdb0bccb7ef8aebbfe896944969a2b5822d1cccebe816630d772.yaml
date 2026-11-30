@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1564.004
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:f40cb0c5f2942fca137a959bd96f4123efdeeae234c942229cf1c66b159972ed
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Mavinject/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -94,6 +94,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:e65914d64e4733d4e09593b4261afa132f746a0d5958da6b50d31c23a01cfecd

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:af3d4e8a53b7b9c8f7b93bd600feef7da74c81efeab3f41dfe28de36324eff17
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Outlook/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -94,6 +94,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:fe5d0beffc4b401c001f28468fdee9777dcfbbdb1b87deb8765aac2a36448424

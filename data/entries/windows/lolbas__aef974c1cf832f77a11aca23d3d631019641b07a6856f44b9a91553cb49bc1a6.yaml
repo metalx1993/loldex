@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1127
 opsec:
@@ -52,7 +52,7 @@ source_data:
       document_sha256: sha256:cd5c9dcbee2b0420875e45e937d715f43814a4d1e203623758e747fbd9c81aa0
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/dotnet-trace/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -89,6 +89,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:97f5d7f6b08556675799ff16faf56abdc1f8b418f67eb63d1f4179595c45a91b

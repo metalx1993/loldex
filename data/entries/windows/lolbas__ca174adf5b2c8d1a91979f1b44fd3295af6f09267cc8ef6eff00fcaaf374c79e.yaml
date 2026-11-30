@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -54,7 +54,7 @@ source_data:
       document_sha256: sha256:f10c65a9bcc2dade93bd82d41cb12450fa85f0c5e7a3782175787101c74bf908
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Ldifde/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -91,6 +91,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:0a91f1363ee89a6c794439183b9cfd91a9025c4e556db03249862fa4d24f5a5c

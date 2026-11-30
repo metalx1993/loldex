@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -51,7 +51,7 @@ source_data:
       document_sha256: sha256:21062104bd499df8e22549a74c00c2b9eb083b224d3bfe0cb2d584ab0de182ab
     upstream_url: https://lolbas-project.github.io/lolbas/Libraries/Scrobj/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -88,6 +88,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:c7df764e83d87d6c3b894aae358ac53bab4debe4f6d35aa3543ce6b575842a8e

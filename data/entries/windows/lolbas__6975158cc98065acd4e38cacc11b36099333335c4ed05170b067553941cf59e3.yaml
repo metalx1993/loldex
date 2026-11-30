@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -60,7 +60,7 @@ source_data:
       document_sha256: sha256:294d551cba341ec237b69d8868e9ab871bdedaef7cd5c4aab442c0ad9eba5e10
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/MsoHtmEd/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -97,6 +97,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:5eaf7db1fe92b7220eaccf9b5d7863f5a9692bcc08bc602503e6550f10a00903

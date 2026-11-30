@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.003
 opsec:
@@ -81,7 +81,7 @@ source_data:
       document_sha256: sha256:e6f6ddaf68bb4fd189633d20d228c01655a95ab0df4ba8ad78bd06cb304ccda3
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Cmstp/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -125,6 +125,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:8bf9361ef00193574728759751a1ba7a39cf0c972fc9b8f3fb86858ac6256a35

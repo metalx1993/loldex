@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.011
 opsec:
@@ -75,7 +75,7 @@ source_data:
       document_sha256: sha256:6b70a2b36b19999882c37284eea38b3c1c30c3b85fd449a82f7a048b94dd74f3
     upstream_url: https://lolbas-project.github.io/lolbas/Libraries/Advpack/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -119,6 +119,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:f2804516e1791bc8bb10ababd3f0b42d6949a159151c8d4ccb01184327c0b973

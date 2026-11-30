@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.012
 opsec:
@@ -51,7 +51,7 @@ source_data:
       document_sha256: sha256:b1dcc009e36037a26910a630c444570ff9f23d4536de1a9a238c87834fee3b7a
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Verclsid/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -88,6 +88,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:8c272b636a00a17b9c136b45149fffc87ae0e7bb2048bfe21acc29f8dd17bccd

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1202
 opsec:
@@ -56,7 +56,7 @@ source_data:
       document_sha256: sha256:fe9ca77b723f3d6c1bc0642160af5bb63b5b6ffba5fef4a17c0d449321d7363d
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Pcalua/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -93,6 +93,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:46f0ae270191ede17a8cdd17a362ab3b37788d5b37ed54b24d04b48017207769

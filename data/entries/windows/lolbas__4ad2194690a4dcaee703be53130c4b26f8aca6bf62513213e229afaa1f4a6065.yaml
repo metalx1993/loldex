@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1036.005
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:a5916baca8dafb42c6f398520888bf273ccf362f7cb08f8fc992a4e30c0e0340
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Colorcpl/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-write
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:ba760d28ac2cc0cfb65b80f14be4ba5f81e8caeddf3265dcfe490c2ddb01959e

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1202
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:a6a36cdb5daee83450ab57836e3d378d6ce66e8d02a7254926995c748c8073e2
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/XBootMgrSleep/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:cadc11dd0338bc6eef77bb0d54072d2e6e33e9b101ffbd5b0a416144f5a94fb3

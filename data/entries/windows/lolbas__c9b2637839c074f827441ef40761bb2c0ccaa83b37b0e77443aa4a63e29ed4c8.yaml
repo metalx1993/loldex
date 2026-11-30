@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -73,7 +73,7 @@ source_data:
       document_sha256: sha256:a08756d1cb9af0d595d7ad475eb78d6023fc4542bfa1d4935c455eb489bdb223
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Winget/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -110,6 +110,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:157b65d1c000454b57ccfd6c5a19f4f38e068901b73807b976a7e2addae2643d

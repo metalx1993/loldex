@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1127
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:9af589c3cf2c0b08d5ced3f7a8820fb8361cb9e0b3fa1a6462b9cadee78031d5
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Rcsi/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -101,6 +101,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:eb9d776762f264ae88e1fddf08aa474c3a962acc1fe5c035ae77b05c13be0ed3

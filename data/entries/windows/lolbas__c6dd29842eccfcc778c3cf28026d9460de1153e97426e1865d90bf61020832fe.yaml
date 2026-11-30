@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1202
 opsec:
@@ -54,7 +54,7 @@ source_data:
       document_sha256: sha256:9a42e263e20b3de76659f9e08993b841e6f079829fc6ed2ad31e72d7fa4d6281
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Conhost/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -91,6 +91,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:eca62e6ac362ff5a6557d25928f03d4f66364b07361861ef4959c7436ead72c5

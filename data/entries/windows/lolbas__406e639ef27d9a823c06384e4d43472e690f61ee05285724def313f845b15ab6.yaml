@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.011
 opsec:
@@ -66,7 +66,7 @@ source_data:
       document_sha256: sha256:b4ae9dcba5c47c80876983fc7d99191b18589a38b08e1aaa3e491088a35086b5
     upstream_url: https://lolbas-project.github.io/lolbas/Libraries/Setupapi/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -110,6 +110,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:0fc2cc0de06f3c9ba47bc23b96318d3ad0706b8c91b5c9d85d44d3dc86b2c50a

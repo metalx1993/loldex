@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:6343198a43a9ea29fc6cd6edf9e8f2fcfdaf9b051a8292b109662a079438a3d6
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/IMEWDBLD/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:bd08d60a5414e98113dbabecce080bc85eacb9efe110d32c5892fac8b2186a02

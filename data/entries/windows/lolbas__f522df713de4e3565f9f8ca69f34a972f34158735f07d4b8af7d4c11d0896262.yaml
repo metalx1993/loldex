@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1127
 opsec:
@@ -47,7 +47,7 @@ source_data:
       document_sha256: sha256:0a622771dee2ce3e55fdf63cbae0ec720c7a9b9bc5626c203bef6a66e3268920
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/AppLauncher/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -84,6 +84,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:d887b3be47482477f08f7b1fe171546af1da6e0b7e888f4db6a7fa0ffc3df93a

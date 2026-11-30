@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1105
 opsec:
@@ -59,7 +59,7 @@ source_data:
       document_sha256: sha256:55446311f42708bb15d3b7a225a1d8c725e23faeda5da521fc1d558a0589a3bc
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Ftp/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-download
@@ -96,6 +96,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:8c1fe244369fc6c58989900d9d1772c3f7dcf4059062edc23499febb4ef5b519

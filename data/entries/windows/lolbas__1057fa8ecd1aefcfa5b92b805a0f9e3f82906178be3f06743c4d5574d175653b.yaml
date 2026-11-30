@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1548.002
 opsec:
@@ -52,7 +52,7 @@ source_data:
       document_sha256: sha256:92ad0cac954698062cbc2de561fc775ce0a3ac4cb30beba224ff6880dba9829b
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Eudcedit/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: privilege-escalation
@@ -96,6 +96,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:801e8315e4ed79b6dc11d34e71cca851d01de483db503b329029295ff805e869

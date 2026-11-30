@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.009
 opsec:
@@ -64,7 +64,7 @@ source_data:
       document_sha256: sha256:3ea5c45f313d3f62e7659911d4b6e94e44e74c999596ccbc63a7cc163e63e6e2
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Regasm/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -108,6 +108,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:dd16885ad56874365c411f3909c747c5cc753495733abe7bfc8b24e380019711

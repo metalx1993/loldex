@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1055
 opsec:
@@ -64,7 +64,7 @@ source_data:
       document_sha256: sha256:4c61e0cbc78fffa94442a3bfa8659a9f35490895ad0cc0a7b9ca17614368b0ff
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Coregen/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -101,6 +101,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:5b56acc7fadbabf41c8062adadd2ab2439e9e9b4ce4e8ac419e7d6409f316a22

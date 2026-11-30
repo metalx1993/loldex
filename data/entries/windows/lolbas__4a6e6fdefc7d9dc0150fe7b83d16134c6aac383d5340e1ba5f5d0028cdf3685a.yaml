@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1562.001
 opsec:
@@ -52,7 +52,7 @@ source_data:
       document_sha256: sha256:1a66e2f94559e3928fe595943b08052f56b77c1a946ba09a64c81536f0a6f520
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/FltMC/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -89,6 +89,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:417a019af2c1ce6edc7d54f93aaedbc9df13a3914f081ed11fdce7fbf765e2e9

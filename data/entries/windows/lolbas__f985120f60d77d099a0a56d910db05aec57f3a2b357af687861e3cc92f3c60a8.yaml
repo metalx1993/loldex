@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1127
 opsec:
@@ -45,7 +45,7 @@ source_data:
       document_sha256: sha256:df138daab2b071412ca2729d8c90dc59f57ac9254c7d7d9d14c65232213250fe
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Mpiexec/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -82,6 +82,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:662dc05f674dc98951470c5fc2ff92104aba13a0b381384c0633b0408aa9605f

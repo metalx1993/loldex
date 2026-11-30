@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.011
 opsec:
@@ -52,7 +52,7 @@ source_data:
       document_sha256: sha256:83908bd0a7b8976c330cbd763ab4d38eb272f7565eb75980a2379f44df3f1766
     upstream_url: https://lolbas-project.github.io/lolbas/Libraries/Shdocvw/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -89,6 +89,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:a8c5b27321cc1583d3b22b54c5a74d4781784e465ac06f9cedf02b8694303d66

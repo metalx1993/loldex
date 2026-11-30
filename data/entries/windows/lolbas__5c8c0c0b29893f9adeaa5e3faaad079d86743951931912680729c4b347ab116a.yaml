@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218.007
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:adc51731e27418866589a985a5d00777b1a0c18740ea62765bb30fe338ef202f
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Devinit/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:2e52e0410c999fafd487a102d2f6b0a00a053bf32f2c5477ce57d89cef8fc745

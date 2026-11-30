@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1003.003
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:49ab044d609cd1a24b35d1279ff9148084e6a73c26a4b6ec36135855b1cef49d
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Diskshadow/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: credential-dump
@@ -94,6 +94,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:dc95b2cfc01e4132840fb337c9440333762c953ecbe3312ce4007c6ac25df968

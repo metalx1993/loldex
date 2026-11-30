@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1202
 opsec:
@@ -59,7 +59,7 @@ source_data:
       document_sha256: sha256:0bccf970b5aeaf5aeefd5ef7269dda31712c81c199df22620a3fe058dbc00a47
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Unregmp2/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -96,6 +96,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:e091bca4398a6a4755510c6c010c90ef7a5733c5262ec9e33415f0a91d1f071a

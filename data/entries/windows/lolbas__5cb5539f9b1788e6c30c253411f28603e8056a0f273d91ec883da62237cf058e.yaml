@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 aliases:
 - cl_mutexverifiers
 attack_techniques:
@@ -55,7 +55,7 @@ source_data:
       document_sha256: sha256:2d9123563191165bce722b38ae5b7c06d893a4ca726f5ee8e0b06f74f4b4f5bc
     upstream_url: https://lolbas-project.github.io/lolbas/Scripts/CL_mutexverifiers/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -92,6 +92,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:efb633f2c9727dbba71553ca1dd231edd87605e4ba10f2689f97d4ce31503d70

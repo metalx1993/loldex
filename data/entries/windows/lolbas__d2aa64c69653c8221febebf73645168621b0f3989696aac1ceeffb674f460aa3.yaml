@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1548.002
 opsec:
@@ -78,7 +78,7 @@ source_data:
       document_sha256: sha256:d2e07565dfeb35f46e6f2ec4793206423ed97f9d6d2e7375deeaa67196ea691c
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Eventvwr/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: privilege-escalation
@@ -122,6 +122,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:3a85dbbb8e559b793c228d04fe758af9551ee02525e8e3f4515ccb12af02f7c8

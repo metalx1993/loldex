@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1216
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:9dc4274035c641dbb0eba68aa9547de2e15b37382ba5edc2af4ffca4ccc938d5
     upstream_url: https://lolbas-project.github.io/lolbas/Scripts/Launch-VsDevShell/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -94,6 +94,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:7ae59ea112f76a9539a796b8155c0b5861551db23772fa15e3a20694da3bdfa8

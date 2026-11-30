@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1048
 opsec:
@@ -47,7 +47,7 @@ source_data:
       document_sha256: sha256:8ff0bfae3572e10e56718b88cbfdf7a9942f9b6ac1022467a1899e53af0556e4
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Testwindowremoteagent/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: file-upload
@@ -84,6 +84,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:c1be34593e50d3ee9a1397b572234322d148bfd40cf2e5cab1f3c6daca9decff

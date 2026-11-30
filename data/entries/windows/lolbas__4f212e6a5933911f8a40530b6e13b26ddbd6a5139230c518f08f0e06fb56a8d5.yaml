@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1218
 opsec:
@@ -51,7 +51,7 @@ source_data:
       document_sha256: sha256:3c24b231ca393565c69a8dbee83c954160c865a3970df79582ab5eb00ed5bcdb
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Rasautou/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -88,6 +88,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:180b7b50d6315ab1fccf2d52bd870376a508a394f32914b6f50c45560f1061d3

@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 attack_techniques:
 - T1548.002
 opsec:
@@ -64,7 +64,7 @@ source_data:
       document_sha256: sha256:45fdf65b58d52ac5f984dc57bcfdde45d30c46efab9c92782998d66e8431a4c9
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Wsreset/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: privilege-escalation
@@ -108,6 +108,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:bac60258c42db4b0c2832e7d67f238ace71bb8745fa1e831c24dcdc27469d50d

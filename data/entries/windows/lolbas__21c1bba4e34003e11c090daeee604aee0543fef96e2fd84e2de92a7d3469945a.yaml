@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-23'
+  last_synced: '2026-11-30'
 aliases:
 - cl_loadassembly
 attack_techniques:
@@ -53,7 +53,7 @@ source_data:
       document_sha256: sha256:22e5b3f1b1a081b0ae0c5701697bdc56481138f4cd11e60582bd9ac9ee97801a
     upstream_url: https://lolbas-project.github.io/lolbas/Scripts/CL_LoadAssembly/
     upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-23'
+    last_synced: '2026-11-30'
 enrichment:
   capabilities:
   - value: command-execution
@@ -90,6 +90,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-23'
+  projected_at: '2026-11-30'
   source_hashes:
     LOLBAS: sha256:73fcba1da8453fb0b4c567bfdb3bcbd5e191dcd93343bdd02f68625b5fc2f8c6
