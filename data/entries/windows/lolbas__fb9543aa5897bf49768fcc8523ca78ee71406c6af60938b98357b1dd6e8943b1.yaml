@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-30'
+  upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+  last_synced: '2026-12-07'
 attack_techniques:
 - T1202
 opsec:
@@ -55,15 +55,15 @@ source_data:
         \  - Person: Kyle Hanslovan\n    Handle: '@kylehanslovan'\n  - Person: Fab\n    Handle: '@0rbz_'\n"
       document_sha256: sha256:fe9ca77b723f3d6c1bc0642160af5bb63b5b6ffba5fef4a17c0d449321d7363d
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Pcalua/
-    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-30'
+    upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+    last_synced: '2026-12-07'
 enrichment:
   capabilities:
   - value: command-execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   phases:
@@ -71,7 +71,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   attack_techniques:
@@ -79,7 +79,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   privilege_required:
@@ -87,12 +87,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-30'
+  projected_at: '2026-12-07'
   source_hashes:
-    LOLBAS: sha256:c3f6a078d13664b4fe8787d35ce795b52ae4258e959e391af22e262c6f7f37c7
+    LOLBAS: sha256:d057ecea634f552379f5604a8c0a8319b4e1b511fb48e834d55c352b79257f76

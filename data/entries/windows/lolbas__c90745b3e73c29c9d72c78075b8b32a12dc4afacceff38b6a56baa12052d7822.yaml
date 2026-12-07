@@ -11,8 +11,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-30'
+  upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+  last_synced: '2026-12-07'
 attack_techniques:
 - T1610
 opsec:
@@ -79,15 +79,15 @@ source_data:
         \nAcknowledgement:\n  - Person: Konrad 'unrooted' Klawikowski\n"
       document_sha256: sha256:9165ceac36ef1197537a573245847596fe877ef9a38e80678d122bfef69d9ec9
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Wslc/
-    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-30'
+    upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+    last_synced: '2026-12-07'
 enrichment:
   capabilities:
   - value: command-execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   phases:
@@ -95,7 +95,7 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   attack_techniques:
@@ -103,7 +103,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   privilege_required:
@@ -111,12 +111,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-30'
+  projected_at: '2026-12-07'
   source_hashes:
-    LOLBAS: sha256:cd37de1b15365dedca1a6eb875025b2b5adc166efe9005dfdf75247894e36e8a
+    LOLBAS: sha256:9d93738be68581f1b8854fd410daf4b7286e25c529396d643795c906dd1208dd

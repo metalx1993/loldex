@@ -12,8 +12,8 @@ sources:
 - project: LOLBAS
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
-  upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-  last_synced: '2026-11-30'
+  upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+  last_synced: '2026-12-07'
 attack_techniques:
 - T1218
 opsec:
@@ -70,15 +70,15 @@ source_data:
         Acknowledgement:\n  - Person: Oddvar Moe\n    Handle: '@oddvarmoe'\n"
       document_sha256: sha256:2639d38ac1dbf8c79fb53101d98c9c5e8ce90fedf84cfe9ba2de42782151446b
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Bginfo/
-    upstream_version: 98a39d57b0a3873d635cd5594f2dbffa83891bc3
-    last_synced: '2026-11-30'
+    upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+    last_synced: '2026-12-07'
 enrichment:
   capabilities:
   - value: defense-evasion
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   phases:
@@ -86,14 +86,14 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   - value: execution
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   attack_techniques:
@@ -101,7 +101,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
   privilege_required:
@@ -109,12 +109,12 @@ enrichment:
     provenance:
       type: adapter
       source: LOLBAS
-      adapter: lolbas@98a39d57b0a3873d635cd5594f2dbffa83891bc3
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
     confidence:
       level: high
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-11-30'
+  projected_at: '2026-12-07'
   source_hashes:
-    LOLBAS: sha256:1406e32027b8138e468c0ade29ddfcc8c8789e83178a8c694bbed74b739eb6a2
+    LOLBAS: sha256:f1471d6d3804b7d44619cb28320a36a87e16eabc3c83ef9c970be12738cbbf9f

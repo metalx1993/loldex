@@ -1,0 +1,101 @@
+id: lolbas/T3RoZXJNU0JpbmFyaWVzL1ZjeHByb2pSZWFkZXIueW1s/RXhlY3V0ZQ/0
+type: binary
+platform: windows
+name: VcxprojReader.exe
+phases:
+- execution
+capabilities:
+- command-execution
+privilege_required: user
+sources:
+- project: LOLBAS
+  upstream_url: https://lolbas-project.github.io
+  license: GPL-3.0
+  upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+  last_synced: '2026-12-07'
+attack_techniques:
+- T1127
+opsec:
+  noise: high
+  triggers: VcxprojReader.exe with an interactive or non-Visual-Studio parent.
+commands:
+- template: VcxprojReader.exe /DataBase:x /WriteProjectData /WriteDynamicConfigData "/p:Configuration=Debug;Platform=x64"
+    "{PATH_ABSOLUTE:.csproj}"
+  comment: Loads caller-controlled MSBuild XML and executes a redefined design-time target, such as GetProjectDirectories.
+    CodeTaskFactory can compile and execute inline C# inside VcxprojReader.exe, while an Exec task can
+    launch a child process. No payload DLL, signing, or host relocation is required; the input extension
+    is not enforced and MOTW on the tested XML was ignored on this CLI path.
+references:
+- https://lolbas-project.github.io/lolbas/OtherMSBinaries/VcxprojReader/
+tags:
+- windows
+- lolbas
+source_data:
+  LOLBAS:
+    raw:
+      name: VcxprojReader.exe
+      category: Execute
+      privileges: User
+      mitre_id: T1127
+      source_file: OtherMSBinaries/VcxprojReader.yml
+      command_source_index: 0
+      document_utf8: "---\nName: VcxprojReader.exe\nDescription: Microsoft Visual Studio C++ design-time\
+        \ project reader used to evaluate project data and design-time build targets.\nAuthor: 'Cory Rondorf\
+        \ (@r0nd-0)'\nCreated: 2026-10-27\nCommands:\n  - Command: VcxprojReader.exe /DataBase:x /WriteProjectData\
+        \ /WriteDynamicConfigData \"/p:Configuration=Debug;Platform=x64\" \"{PATH_ABSOLUTE:.csproj}\"\n\
+        \    Description: Loads caller-controlled MSBuild XML and executes a redefined design-time target,\
+        \ such as GetProjectDirectories. CodeTaskFactory can compile and execute inline C# inside VcxprojReader.exe,\
+        \ while an Exec task can launch a child process. No payload DLL, signing, or host relocation is\
+        \ required; the input extension is not enforced and MOTW on the tested XML was ignored on this\
+        \ CLI path.\n    Usecase: Execute arbitrary inline C# or spawn a child process through a Microsoft-signed\
+        \ binary.\n    Category: Execute\n    Privileges: User\n    MitreID: T1127\n    OperatingSystem:\
+        \ Windows 10, Windows 11\n    Tags:\n      - Execute: Csharp\nFull_Path:\n  - Path: C:\\Program\
+        \ Files\\Microsoft Visual Studio\\2022\\Community\\Common7\\IDE\\VcxprojReader.exe\nCode_Sample:\n\
+        \  - Code: https://github.com/r0nd-0/lolbas-findings/blob/main/vcxprojreader/POC/MessageBox.csproj\n\
+        Detection:\n  - IOC: VcxprojReader.exe with an interactive or non-Visual-Studio parent.\n  - IOC:\
+        \ VcxprojReader.exe reading MSBuild XML outside normal solution/build trees, or spawning a child\
+        \ / making network connections.\nResources:\n  - Link: https://github.com/r0nd-0/lolbas-findings/tree/main/vcxprojreader\n\
+        Acknowledgement:\n  - Person: Cory Rondorf\n"
+      document_sha256: sha256:c3eab5a9977916ce9226f67092d615f85026162f81d7ab6e1dd7a79a0fda01c8
+    upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/VcxprojReader/
+    upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
+    last_synced: '2026-12-07'
+enrichment:
+  capabilities:
+  - value: command-execution
+    provenance:
+      type: adapter
+      source: LOLBAS
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
+    confidence:
+      level: high
+  phases:
+  - value: execution
+    provenance:
+      type: adapter
+      source: LOLBAS
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
+    confidence:
+      level: high
+  attack_techniques:
+  - value: T1127
+    provenance:
+      type: upstream
+      source: LOLBAS
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
+    confidence:
+      level: high
+  privilege_required:
+    value: user
+    provenance:
+      type: adapter
+      source: LOLBAS
+      adapter: lolbas@16bf05020c6fb93d37c8fce085508c7eb677c25f
+    confidence:
+      level: high
+_meta:
+  schema_version: 1
+  generated_by: loldex-projection
+  projected_at: '2026-12-07'
+  source_hashes:
+    LOLBAS: sha256:598e6a2cca83fe8fb523a533d0c57aecfe6d97ccf16670e3b15daeac45cfb7fe
