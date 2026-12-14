@@ -13,8 +13,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -32,7 +32,10 @@ commands:
     returns STATUS_SUCCESS immediately with no caller validation. A handshake IOCTL accepts a user-chosen
     0x200-byte XOR keypad (sending all zeros effectively disables the XOR layer). WHQL attestation signed
     with an active Microsoft certificate. KASLR bypass confirmed via physical memory PE header scan. Loads
-    on any x64 Windows without ArgusMonitor software.
+    on any x64 Windows without ArgusMonitor software. Argotronic describes kernel-driver hardening in
+    the Argus Monitor 7.5.01 release notes and recommends updating to 7.5.01 or later. The linked VirusTotal
+    report identifies the vendor-provided SHA-256 as ArgusMonitor.sys 4.10.0; it does not verify the fixes
+    or establish that the driver is benign. The tracked 2.40.2 sample remains vulnerable.
 driver_detail:
   samples:
   - Filename: ArgusMonitor.sys
@@ -215,7 +218,10 @@ driver_detail:
       returns STATUS_SUCCESS immediately with no caller validation. A handshake IOCTL accepts a user-chosen
       0x200-byte XOR keypad (sending all zeros effectively disables the XOR layer). WHQL attestation signed
       with an active Microsoft certificate. KASLR bypass confirmed via physical memory PE header scan.
-      Loads on any x64 Windows without ArgusMonitor software.
+      Loads on any x64 Windows without ArgusMonitor software. Argotronic describes kernel-driver hardening
+      in the Argus Monitor 7.5.01 release notes and recommends updating to 7.5.01 or later. The linked
+      VirusTotal report identifies the vendor-provided SHA-256 as ArgusMonitor.sys 4.10.0; it does not
+      verify the fixes or establish that the driver is benign. The tracked 2.40.2 sample remains vulnerable.
     Usecase: Elevate privileges
     Privileges: kernel
     OperatingSystem: Windows 10
@@ -223,6 +229,8 @@ driver_detail:
 references:
 - https://github.com/magicsword-io/LOLDrivers/issues/297
 - https://www.argusmonitor.com/
+- https://www.argusmonitor.com/history.php?language=en
+- https://www.virustotal.com/gui/file/c63d50a1839c3f7778111565666cf2fc404f5f79f53d0969aad9e3adf4ae8167/details
 tags:
 - windows
 - driver
@@ -247,17 +255,21 @@ source_data:
         \ no caller validation. A handshake IOCTL\n    accepts a user-chosen 0x200-byte XOR keypad (sending\
         \ all zeros effectively disables\n    the XOR layer). WHQL attestation signed with an active Microsoft\
         \ certificate.\n    KASLR bypass confirmed via physical memory PE header scan. Loads on any x64\
-        \ Windows\n    without ArgusMonitor software.\n  Usecase: Elevate privileges\n  Privileges: kernel\n\
-        \  OperatingSystem: Windows 10\nResources:\n- https://github.com/magicsword-io/LOLDrivers/issues/297\n\
-        - https://www.argusmonitor.com/\nDetection: []\nAcknowledgement:\n  Person: Patrick Saif\n  Handle:\
-        \ '@weezerOSINT'\nKnownVulnerableSamples:\n- Filename: ArgusMonitor.sys\n  MD5: 2b4c57b09ffd3bedfe33416eb78fddee\n\
-        \  SHA1: f1bf09e1932863e0e29cbdef2db5c5fe48b4015c\n  SHA256: df9b2892498c68805fdc0fabb369f8bcf011e784898cb32fdc5d85f6123f1126\n\
-        \  Signature: ''\n  Date: ''\n  Publisher: ''\n  Company: Argotronic eGbR\n  Description: Argus\
-        \ Monitor Hardware Access Driver\n  Product: Argus Monitor Driver\n  ProductVersion: 2.40.2\n\
-        \  FileVersion: 2.40.2\n  MachineType: AMD64\n  OriginalFilename: ArgusMonitor.sys\n  Authentihash:\n\
-        \    MD5: a944c88ef70fa8fe19f81881f5aae9e6\n    SHA1: 87688ce7d806c8dfd74e553b2e834de6cfecc985\n\
-        \    SHA256: 8aa91af14c3af2a7491d07a24886d5750e28886d96b442cd60ac8ee1d144f961\n  RichPEHeaderHash:\n\
-        \    MD5: 85000c08f1f9102a4c1b95614f1751ef\n    SHA1: f898d898512b1df21be94d442075d6333cd8a998\n\
+        \ Windows\n    without ArgusMonitor software.\n    Argotronic describes kernel-driver hardening\
+        \ in the Argus Monitor 7.5.01\n    release notes and recommends updating to 7.5.01 or later. The\
+        \ linked\n    VirusTotal report identifies the vendor-provided SHA-256 as ArgusMonitor.sys\n \
+        \   4.10.0; it does not verify the fixes or establish that the driver is benign.\n    The tracked\
+        \ 2.40.2 sample remains vulnerable.\n  Usecase: Elevate privileges\n  Privileges: kernel\n  OperatingSystem:\
+        \ Windows 10\nResources:\n- https://github.com/magicsword-io/LOLDrivers/issues/297\n- https://www.argusmonitor.com/\n\
+        - https://www.argusmonitor.com/history.php?language=en\n- https://www.virustotal.com/gui/file/c63d50a1839c3f7778111565666cf2fc404f5f79f53d0969aad9e3adf4ae8167/details\n\
+        Detection: []\nAcknowledgement:\n  Person: Patrick Saif\n  Handle: '@weezerOSINT'\nKnownVulnerableSamples:\n\
+        - Filename: ArgusMonitor.sys\n  MD5: 2b4c57b09ffd3bedfe33416eb78fddee\n  SHA1: f1bf09e1932863e0e29cbdef2db5c5fe48b4015c\n\
+        \  SHA256: df9b2892498c68805fdc0fabb369f8bcf011e784898cb32fdc5d85f6123f1126\n  Signature: ''\n\
+        \  Date: ''\n  Publisher: ''\n  Company: Argotronic eGbR\n  Description: Argus Monitor Hardware\
+        \ Access Driver\n  Product: Argus Monitor Driver\n  ProductVersion: 2.40.2\n  FileVersion: 2.40.2\n\
+        \  MachineType: AMD64\n  OriginalFilename: ArgusMonitor.sys\n  Authentihash:\n    MD5: a944c88ef70fa8fe19f81881f5aae9e6\n\
+        \    SHA1: 87688ce7d806c8dfd74e553b2e834de6cfecc985\n    SHA256: 8aa91af14c3af2a7491d07a24886d5750e28886d96b442cd60ac8ee1d144f961\n\
+        \  RichPEHeaderHash:\n    MD5: 85000c08f1f9102a4c1b95614f1751ef\n    SHA1: f898d898512b1df21be94d442075d6333cd8a998\n\
         \    SHA256: 9085a001626b4a177dce351502d8d067b09bb01897f05a4f8df74d029d015d65\n  Sections:\n \
         \   .text:\n      Entropy: 6.378637666756354\n      Virtual Size: '0xbd51'\n    .rdata:\n    \
         \  Entropy: 4.527921403334535\n      Virtual Size: '0xdcc'\n    .data:\n      Entropy: 5.12223830836559\n\
@@ -301,15 +313,15 @@ source_data:
         \ ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft\n        Windows Third Party\
         \ Component CA 2014\n      Version: 1\n  LoadsDespiteHVCI: 'TRUE'\n  Imphash: 4b49c58600454042bacf975ac70550e3\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -317,7 +329,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -326,7 +338,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -334,7 +346,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -343,7 +355,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -351,13 +363,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:f52b9d4e7379f31150084ff22ba2034704189eab61456dee669c924f1560e324
+    LOLDrivers: sha256:f7b6900b1147ac98ae61b9fb7749f9d0d6d88cad6286fcd76e0ab42e9fb1fb1f

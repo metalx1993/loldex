@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1218.005
 opsec:
@@ -101,7 +101,7 @@ source_data:
       document_sha256: sha256:8c63aedab8b425a951a7e191292835d4ab7c08479051b48574c4bb845015f0de
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Mshta/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -138,6 +138,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:a1c82b1d203dad227efcde83ebf47bd343989f541408e977716d232e3f5fe91f

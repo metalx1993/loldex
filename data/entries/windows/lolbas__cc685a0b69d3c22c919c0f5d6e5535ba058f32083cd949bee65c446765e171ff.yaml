@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1564.004
 opsec:
@@ -81,7 +81,7 @@ source_data:
       document_sha256: sha256:dcf494d25b3fb49cb60e40288a1bbab5301fa4e39046b16b029d07e592b849eb
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Esentutl/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: file-download
@@ -118,6 +118,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:a0ef0b72a106ecefda8a45a3b3be8e50244eddc422c875619769e92cda3ba4ce

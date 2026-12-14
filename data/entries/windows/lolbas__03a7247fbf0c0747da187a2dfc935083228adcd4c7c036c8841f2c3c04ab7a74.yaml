@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1202
 opsec:
@@ -49,7 +49,7 @@ source_data:
       document_sha256: sha256:72bb35424d2a7e81bd123ae07d1f74da18f62aa9244b17820c8534792b9c4dd6
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Vshadow/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -86,6 +86,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:c62046190815974208e078debb819270b2953e74e5a8ef1ee02f01e942137480

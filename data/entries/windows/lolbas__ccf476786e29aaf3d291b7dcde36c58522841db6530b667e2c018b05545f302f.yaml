@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1218.011
 opsec:
@@ -48,7 +48,7 @@ source_data:
       document_sha256: sha256:db70b10c81176f2ac8982eeff5aa4e1fab7e7fae69e75e0e8ea22cde8479be3e
     upstream_url: https://lolbas-project.github.io/lolbas/Libraries/Pcwutl/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -85,6 +85,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:8d2f58418cdcf845d1d58a16c0c3f5e975fbee42a02e50cdf329b33e21a5f00f

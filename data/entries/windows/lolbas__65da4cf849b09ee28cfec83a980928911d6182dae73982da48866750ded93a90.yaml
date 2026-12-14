@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1562.001
 opsec:
@@ -68,7 +68,7 @@ source_data:
       document_sha256: sha256:420a03a02a6d176e867263230b21f56c1852c277eefbbe1bad7bb0d2c2a9fe26
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Fsutil/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -105,6 +105,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:bf801a747eacd677fde6c5fcb7ed0f5e660ba4fe7192a89c4ea91e90d7366358

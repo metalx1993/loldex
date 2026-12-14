@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -103,15 +103,15 @@ source_data:
         \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 05ac1c64ca16ab0517fe85d4499d08199e63df26\n\
         \        SHA256: b430d3a0bdb837a5d6625d3b1cef07abd1953f969869ff6cf7ba398ae605431a\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -120,7 +120,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -129,7 +129,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -137,13 +137,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:851a1ac49de04a4cfa4c7ef4e18a652e6531adf3b2a1b57e562692d731618bfd
+    LOLDrivers: sha256:a952852e72b35fa40a2168c9e3e91f16c9408ae53417ac3b8441747abcab6df2

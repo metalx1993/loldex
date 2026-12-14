@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -1016,6 +1016,7 @@ driver_detail:
   category: vulnerable driver
 references:
 - https://github.com/elastic/protections-artifacts/search?q=VulnDriver
+- https://steamcommunity.com/games/310950/announcements/detail/834680518441056080
 tags:
 - windows
 - driver
@@ -1030,7 +1031,8 @@ source_data:
         \  Command: sc.exe create capcom.sys binPath=C:\\windows\\temp\\capcom.sys type=kernel\n    &&\
         \ sc.exe start capcom.sys\n  Description: ''\n  OperatingSystem: Windows 10\n  Privileges: kernel\n\
         \  Usecase: Elevate privileges\nResources:\n- https://github.com/elastic/protections-artifacts/search?q=VulnDriver\n\
-        Detection: []\nAcknowledgement:\n  Handle: ''\n  Person: ''\nKnownVulnerableSamples:\n- Authentihash:\n\
+        - https://steamcommunity.com/games/310950/announcements/detail/834680518441056080\nDetection:\
+        \ []\nAcknowledgement:\n  Handle: ''\n  Person: ''\nKnownVulnerableSamples:\n- Authentihash:\n\
         \    MD5: 37458813b5115cbf06552da28fefbbbb\n    SHA1: 1d1cafc73c97c6bcd2331f8777d90fdca57125a3\n\
         \    SHA256: faa08cb609a5b7be6bfdb61f1e4a5e8adf2f5a1d2492f262483df7326934f5d4\n  Company: ''\n\
         \  Copyright: ''\n  CreationTimestamp: '2016-09-05 02:43:33'\n  Date: ''\n  Description: ''\n\
@@ -1388,15 +1390,15 @@ source_data:
         \  INIT:\n      Entropy: 4.123682579107587\n      Virtual Size: '0x114'\n  Signature: ''\n  Signatures:\
         \ {}\n  Imphash: 45bfe170e0cd654bc1e2ae3fca3ac3f4\n  LoadsDespiteHVCI: 'FALSE'\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -1405,7 +1407,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -1414,7 +1416,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -1422,13 +1424,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:a7ba235f9e04b2a5eb06277a1de71fe9095305c9e2a80303a48906b802bfb32f
+    LOLDrivers: sha256:ed752cd6fca3d2afbff261a812a4a2fc639d65bc68e3b510b51386cfd19b7895

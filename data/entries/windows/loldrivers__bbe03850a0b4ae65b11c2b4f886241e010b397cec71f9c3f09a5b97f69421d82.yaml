@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -66,51 +66,6 @@ driver_detail:
     Authentihash:
       SHA1: 5a7dd0da0aee0bdedc14c1b7831b9ce9178a0346
       SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: ASIO32.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda
-      SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: ASIO32.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda
-      SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: ASIO32.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda
-      SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407
   command_metadata:
   - Command: sc.exe create ASIO32.sys binPath=C:\windows\temp\ASIO32.sys type=kernel && sc.exe start ASIO32.sys
     Description: ''
@@ -146,29 +101,17 @@ source_data:
         \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: ASIO32.sys\n    MachineType:\
         \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
         \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 5a7dd0da0aee0bdedc14c1b7831b9ce9178a0346\n\
-        \        SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: ASIO32.sys\n    MachineType:\
-        \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
-        \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda\n\
-        \        SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: ASIO32.sys\n    MachineType:\
-        \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
-        \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda\n\
-        \        SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: ASIO32.sys\n    MachineType:\
-        \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
-        \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 55ab7e27412eca433d76513edc7e6e03bcdd7eda\n\
         \        SHA256: c1b41d6b91448e2409bb2f4fbf4aeb952adf373d0decc9d052277b89ba401407\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -177,7 +120,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -186,7 +129,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -194,13 +137,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:4e4482beab76e10e17fc44232d1f49ab7ccf27b58c167f76b12949794aaaf10b
+    LOLDrivers: sha256:90a8db8a75e290de742d382a487e3bad79f68a9abe1f5c52c86bc6e01d03a669

@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -50,36 +50,6 @@ driver_detail:
     Signature: []
     LoadsDespiteHVCI: 'FALSE'
     Authentihash:
-      SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3
-      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: AsrSetupDrv103.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd
-      SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: AsrSetupDrv103.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
       SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd
       SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853
   - Company: ''
@@ -98,38 +68,6 @@ driver_detail:
     Authentihash:
       SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3
       SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: AsrSetupDrv103.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature:
-    - ''
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3
-      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: AsrSetupDrv103.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature:
-    - ''
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd
-      SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853
   - Company: ''
     Date: ''
     Description: ''
@@ -637,28 +575,12 @@ source_data:
         \      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa\n- Company: ''\n\
         \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
         \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\
-        \ []\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3\n\
-        \      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa\n- Company: ''\n\
-        \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
-        \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\
-        \ []\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd\n\
-        \      SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853\n- Company: ''\n\
-        \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
-        \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\
         \ []\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd\n\
         \      SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853\n- Company: ''\n\
         \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
         \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\n\
         \  - ''\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3\n\
         \      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa\n- Company: ''\n\
-        \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
-        \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\n\
-        \  - ''\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: 0b6ec2aedc518849a1c61a70b1f9fb068ede2bc3\n\
-        \      SHA256: 399effe75d32bdab6fa0a6bffe02dbf0a59219d940b654837c3be1c0bd02e9aa\n- Company: ''\n\
-        \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
-        \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\n\
-        \  - ''\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd\n\
-        \      SHA256: 7aaf2aa194b936e48bc90f01ee854768c8383c0be50cfb41b346666aec0cf853\n- Company: ''\n\
         \  Date: ''\n  Description: ''\n  FileVersion: ''\n  Filename: AsrSetupDrv103.sys\n  MachineType:\
         \ ''\n  OriginalFilename: ''\n  Product: ''\n  ProductVersion: ''\n  Publisher: ''\n  Signature:\n\
         \  - ''\n  LoadsDespiteHVCI: 'FALSE'\n  Authentihash:\n      SHA1: a7948a4e9a3a1a9ed0e4e41350e422464d8313cd\n\
@@ -818,15 +740,15 @@ source_data:
         \ CN=VeriSign Class 3 Code Signing 2010\n        CA\n      Version: 1\n  Imphash: 88e21ed9e717781eaf87209acbdbb567\n\
         \  LoadsDespiteHVCI: 'FALSE'\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -835,7 +757,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -844,7 +766,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -852,13 +774,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:714eca5cc2f7a3bc169913cf75cbfec0da651ebd4d925d5c69ceb3bf05aeae14
+    LOLDrivers: sha256:6204f0f4b4dd17d80fceb49690c78e859179ee39a2f8f0c52d2310a5a26a9065

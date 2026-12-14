@@ -13,8 +13,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1562.001
 opsec:
@@ -25,7 +25,10 @@ commands:
   comment: MonProcessEX.sys is a HONOR MagicAnimation and HONOR PCManager kernel driver that exposes IOCTL
     0x22400C to reach ZwTerminateProcess. The device is accessible to LocalSystem and local administrators,
     and the process-termination path does not verify the caller, allowing an administrator-accessible
-    client to terminate arbitrary user-mode processes except PID 0 and PID 4 from kernel mode.
+    client to terminate arbitrary user-mode processes except PID 0 and PID 4 from kernel mode. The Atos
+    Threat Research Center report provides incident context. Separately, DriverShield reports matching
+    version metadata for a distinct MonProcess.sys sample; this does not establish that the sample has
+    the same vulnerability.
 driver_detail:
   samples:
   - Filename: MonProcessEX.sys
@@ -218,13 +221,18 @@ driver_detail:
     Description: MonProcessEX.sys is a HONOR MagicAnimation and HONOR PCManager kernel driver that exposes
       IOCTL 0x22400C to reach ZwTerminateProcess. The device is accessible to LocalSystem and local administrators,
       and the process-termination path does not verify the caller, allowing an administrator-accessible
-      client to terminate arbitrary user-mode processes except PID 0 and PID 4 from kernel mode.
+      client to terminate arbitrary user-mode processes except PID 0 and PID 4 from kernel mode. The Atos
+      Threat Research Center report provides incident context. Separately, DriverShield reports matching
+      version metadata for a distinct MonProcess.sys sample; this does not establish that the sample has
+      the same vulnerability.
     Usecase: Terminate arbitrary processes through an insufficiently protected kernel IOCTL handler.
     Privileges: kernel
     OperatingSystem: Windows 10
   category: vulnerable driver
 references:
 - https://github.com/magicsword-io/LOLDrivers/issues/384
+- https://www.atos.ai/en/news-insights/blog/trc-hyadanas-new-edr-killer-61-driver-arsenal-built-ransomware-operations
+- https://drivershield.io/DS-D3BFFFC4492C/8a8652604f7789a6259ae05266652580b18729e1f1c05612b9d338eb8379ecee
 tags:
 - windows
 - driver
@@ -241,9 +249,13 @@ source_data:
         \ HONOR PCManager kernel\n    driver that exposes IOCTL 0x22400C to reach ZwTerminateProcess.\
         \ The device is\n    accessible to LocalSystem and local administrators, and the process-termination\n\
         \    path does not verify the caller, allowing an administrator-accessible client to\n    terminate\
-        \ arbitrary user-mode processes except PID 0 and PID 4 from kernel mode.\n  Usecase: Terminate\
-        \ arbitrary processes through an insufficiently protected kernel\n    IOCTL handler.\n  Privileges:\
-        \ kernel\n  OperatingSystem: Windows 10\nResources:\n- https://github.com/magicsword-io/LOLDrivers/issues/384\n\
+        \ arbitrary user-mode processes except PID 0 and PID 4 from kernel mode.\n    The Atos Threat\
+        \ Research Center report provides incident context. Separately,\n    DriverShield reports matching\
+        \ version metadata for a distinct MonProcess.sys\n    sample; this does not establish that the\
+        \ sample has the same vulnerability.\n  Usecase: Terminate arbitrary processes through an insufficiently\
+        \ protected kernel\n    IOCTL handler.\n  Privileges: kernel\n  OperatingSystem: Windows 10\n\
+        Resources:\n- https://github.com/magicsword-io/LOLDrivers/issues/384\n- https://www.atos.ai/en/news-insights/blog/trc-hyadanas-new-edr-killer-61-driver-arsenal-built-ransomware-operations\n\
+        - https://drivershield.io/DS-D3BFFFC4492C/8a8652604f7789a6259ae05266652580b18729e1f1c05612b9d338eb8379ecee\n\
         Detection: []\nAcknowledgement:\n  Person: ''\n  Handle: '@wwwab123'\nKnownVulnerableSamples:\n\
         - Filename: MonProcessEX.sys\n  MD5: b32a250d1ef99bb62dd66cea60311f43\n  SHA1: e674c507ca0c61854c61e316acdf711c790f5d24\n\
         \  SHA256: 72d0b5615b996cbb01b1ca139e627079094f734da48a0435ffd8480a25d0a258\n  Imphash: e5c2e380d0150ab25a79920138b8cc4b\n\
@@ -306,15 +318,15 @@ source_data:
         \    Signer:\n    - SerialNumber: 032fba56284f12315bb78036\n      Issuer: C=BE, O=GlobalSign nv,sa,\
         \ CN=GlobalSign GCC R45 EV CodeSigning CA 2020\n      Version: 1\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -322,7 +334,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -331,7 +343,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -339,7 +351,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -348,7 +360,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -356,13 +368,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:a2b5ae64a55e30d0412965f4f7449d643a6be1c5bc0d7c3e603c6631f47cc41c
+    LOLDrivers: sha256:7cbb1a3ed4223a9b41f56a16ca6179748b077f96f9fab3c5dfccb77d4a9b5c8a

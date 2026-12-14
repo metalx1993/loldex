@@ -1,0 +1,127 @@
+id: loldrivers/b84a695b-0469-4959-b82e-3671bfbb0a09
+type: driver
+platform: windows
+name: HNOs2Ec.sys
+phases:
+- defense-evasion
+capabilities:
+- defense-evasion
+privilege_required: admin
+sources:
+- project: LOLDrivers
+  upstream_url: https://www.loldrivers.io
+  license: MIT
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
+attack_techniques:
+- T1562.001
+opsec:
+  noise: medium
+driver_detail:
+  samples:
+  - Filename: HNOs2Ec.sys
+    MD5: 61b266601cd36709085ed7bfdd7e0e31
+    SHA1: bc0e0d6174f8c2330337313fbfc90fbff6de771f
+    SHA256: ebcb856723bd023c7ecb40fc71b3ff2ed3795fa08313f397569866167655dadf
+    DetectionScope: context-only
+    ContextReason: The exact hash is linked to the reported toolkit, but per-sample vulnerable behavior
+      is not established.
+    Description: HNOs2Ec
+    Company: Honor Device Co., Ltd.
+    InternalName: HNOs2Ec
+    OriginalFilename: HNOs2Ec.sys
+    FileVersion: 1.0.0.1
+    Product: Honor
+    Copyright: Copyright (C) Honor Device Co., Ltd. 2016-2020. All rights reserved.
+  sha256: ebcb856723bd023c7ecb40fc71b3ff2ed3795fa08313f397569866167655dadf
+  signer: Honor Device Co., Ltd.
+  original_filename: HNOs2Ec.sys
+  command_metadata:
+  - Command: ''
+    Description: Atos Threat Research Center identifies this exact HNOs2Ec.sys hash in the Hyadana GodDamn
+      EDR-killer arsenal. Inclusion in the reported toolkit establishes attribution, not demonstrated
+      vulnerable behavior or a successful per-sample exploitation primitive. This unverified record is
+      retained entirely as context-only research.
+    Usecase: Retain toolkit-attribution evidence for defensive investigation; do not use as an active
+      blocking indicator.
+    Privileges: Not established for this sample.
+    OperatingSystem: Windows
+  category: vulnerable driver
+references:
+- https://atos.ai/sites/default/files/2026-11/atos-trc-hyadana-goddamn-research.pdf
+- https://www.atos.ai/en/news-insights/blog/trc-hyadanas-new-edr-killer-61-driver-arsenal-built-ransomware-operations
+- https://www.cybermaxx.com/resources/when-trusted-tools-turn-hostile/
+- https://drivershield.io/DS-18CFCD915AFD/ebcb856723bd023c7ecb40fc71b3ff2ed3795fa08313f397569866167655dadf
+tags:
+- windows
+- driver
+- byovd
+- loldrivers
+source_data:
+  LOLDrivers:
+    raw:
+      file: b84a695b-0469-4959-b82e-3671bfbb0a09.yaml
+      document: "Id: b84a695b-0469-4959-b82e-3671bfbb0a09\nTags:\n- HNOs2Ec.sys\nVerified: 'FALSE'\nDetectionScope:\
+        \ context-only\nContextReason: \"The exact hash is linked to the reported toolkit, but per-sample\
+        \ vulnerable behavior is not established.\"\nAuthor: Jose Enrique Hernandez\nCreated: '2026-11-29'\n\
+        MitreID: T1562.001\nCategory: vulnerable driver\nCommands:\n  Command: ''\n  Description: \"Atos\
+        \ Threat Research Center identifies this exact HNOs2Ec.sys hash in the Hyadana GodDamn EDR-killer\
+        \ arsenal. Inclusion in the reported toolkit establishes attribution, not demonstrated vulnerable\
+        \ behavior or a successful per-sample exploitation primitive. This unverified record is retained\
+        \ entirely as context-only research.\"\n  Usecase: \"Retain toolkit-attribution evidence for defensive\
+        \ investigation; do not use as an active blocking indicator.\"\n  Privileges: \"Not established\
+        \ for this sample.\"\n  OperatingSystem: \"Windows\"\nResources:\n- https://atos.ai/sites/default/files/2026-11/atos-trc-hyadana-goddamn-research.pdf\n\
+        - https://www.atos.ai/en/news-insights/blog/trc-hyadanas-new-edr-killer-61-driver-arsenal-built-ransomware-operations\n\
+        - https://www.cybermaxx.com/resources/when-trusted-tools-turn-hostile/\n- https://drivershield.io/DS-18CFCD915AFD/ebcb856723bd023c7ecb40fc71b3ff2ed3795fa08313f397569866167655dadf\n\
+        Detection: []\nKnownVulnerableSamples:\n- Filename: HNOs2Ec.sys\n  MD5: 61b266601cd36709085ed7bfdd7e0e31\n\
+        \  SHA1: bc0e0d6174f8c2330337313fbfc90fbff6de771f\n  SHA256: ebcb856723bd023c7ecb40fc71b3ff2ed3795fa08313f397569866167655dadf\n\
+        \  DetectionScope: context-only\n  ContextReason: \"The exact hash is linked to the reported toolkit,\
+        \ but per-sample vulnerable behavior is not established.\"\n  Description: HNOs2Ec\n  Company:\
+        \ Honor Device Co., Ltd.\n  InternalName: HNOs2Ec\n  OriginalFilename: HNOs2Ec.sys\n  FileVersion:\
+        \ 1.0.0.1\n  Product: Honor\n  Copyright: Copyright (C) Honor Device Co., Ltd. 2016-2020. All\
+        \ rights reserved.\n"
+    upstream_url: https://www.loldrivers.io
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
+enrichment:
+  capabilities:
+  - value: defense-evasion
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  phases:
+  - value: defense-evasion
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  attack_techniques:
+  - value: T1562.001
+    provenance:
+      type: upstream
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    confidence:
+      level: high
+  privilege_required:
+    value: admin
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
+    confidence:
+      level: low
+_meta:
+  schema_version: 1
+  generated_by: loldex-projection
+  projected_at: '2026-12-14'
+  source_hashes:
+    LOLDrivers: sha256:94321127cbf9fe7107da5fb222dccf5189cbf7cae85493f76e586042c15b3204

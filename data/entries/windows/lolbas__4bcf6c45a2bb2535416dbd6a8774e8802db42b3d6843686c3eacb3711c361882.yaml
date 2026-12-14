@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1547
 opsec:
@@ -48,7 +48,7 @@ source_data:
       document_sha256: sha256:ae740883ab640b26569c37541e91e40cacb9162b5ff1d82c37a29eca003b68c0
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Pnputil/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -85,6 +85,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:9c532368ff56d24c67de358c9e424b3d10f4a5e90aa7e7289c9fb10cf093e49b

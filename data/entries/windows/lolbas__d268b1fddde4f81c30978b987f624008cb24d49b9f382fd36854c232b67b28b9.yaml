@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1105
 opsec:
@@ -62,7 +62,7 @@ source_data:
       document_sha256: sha256:5bcca5344eca9dcbba4943d75fa388ed929e513a0804f7d17cb91a381e99d125
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Winword/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: file-download
@@ -99,6 +99,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:ed58e02b8fe74a69da8628583ec9e9340365efe8337a6a34f51407a79e4f3a3e

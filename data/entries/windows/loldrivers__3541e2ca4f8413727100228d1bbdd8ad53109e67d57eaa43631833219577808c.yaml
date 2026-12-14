@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -5441,6 +5441,7 @@ driver_detail:
   category: vulnerable driver
 references:
 - Internal Research
+- https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=VulnerableDriver%3AWin32%2FRtcore64
 tags:
 - windows
 - driver
@@ -5454,10 +5455,11 @@ source_data:
         \ Nasreddine Bencherchali\nCreated: '2023-05-06'\nMitreID: T1068\nCategory: vulnerable driver\n\
         Commands:\n  Command: sc.exe create RTCore64.sys binPath=C:\\windows\\temp\\RTCore64.sys type=kernel\n\
         \    && sc.exe start RTCore64.sys\n  Description: ''\n  Usecase: Elevate privileges\n  Privileges:\
-        \ kernel\n  OperatingSystem: Windows 10\nResources:\n- Internal Research\nDetection: []\nAcknowledgement:\n\
-        \  Person: ''\n  Handle: ''\nKnownVulnerableSamples:\n- Filename: RTCore64.sys\n  MD5: 3ecd3ca61ffc54b0d93f8b19161b83da\n\
-        \  SHA1: 4f376b1d1439477a426ef3c52e8c1c69c2cb5305\n  SHA256: 03e0581432f5c8cc727a8aa387f5b69ff84d38d0df6f1226c19c6e960a81e1e9\n\
-        \  Authentihash:\n    MD5: a17d227444e090ff69e24fcb6d43162b\n    SHA1: 43d3a3c1f7b14cfcc051cae2534dbbbb4c7fc120\n\
+        \ kernel\n  OperatingSystem: Windows 10\nResources:\n- Internal Research\n- https://www.microsoft.com/en-us/wdsi/threats/malware-encyclopedia-description?Name=VulnerableDriver%3AWin32%2FRtcore64\n\
+        Detection: []\nAcknowledgement:\n  Person: ''\n  Handle: ''\nKnownVulnerableSamples:\n- Filename:\
+        \ RTCore64.sys\n  MD5: 3ecd3ca61ffc54b0d93f8b19161b83da\n  SHA1: 4f376b1d1439477a426ef3c52e8c1c69c2cb5305\n\
+        \  SHA256: 03e0581432f5c8cc727a8aa387f5b69ff84d38d0df6f1226c19c6e960a81e1e9\n  Authentihash:\n\
+        \    MD5: a17d227444e090ff69e24fcb6d43162b\n    SHA1: 43d3a3c1f7b14cfcc051cae2534dbbbb4c7fc120\n\
         \    SHA256: b8eb26b6f79020ae988e4fb752dc06e1b6779749bf4f8df2872fc2b92bab8020\n  Description:\
         \ ''\n  Company: ''\n  InternalName: ''\n  OriginalFilename: ''\n  FileVersion: ''\n  Product:\
         \ ''\n  ProductVersion: ''\n  Copyright: ''\n  MachineType: AMD64\n  Imports:\n  - ntoskrnl.exe\n\
@@ -7412,15 +7414,15 @@ source_data:
         \ CN=VeriSign Class 3 Code Signing 2010\n        CA\n      Version: 1\n  Imphash: 690a0fb27a0c47c785d6bbbfc2e56501\n\
         \  LoadsDespiteHVCI: 'FALSE'\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -7429,7 +7431,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -7438,7 +7440,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -7446,13 +7448,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:e9cf2878cb5738705c8889db426a9800919daa18d40598f103137999f95f153c
+    LOLDrivers: sha256:cf43f05a2cdee4f0cf8e27f0c21dc42f791cd3fd540eb04af736e21fb7b2bd14

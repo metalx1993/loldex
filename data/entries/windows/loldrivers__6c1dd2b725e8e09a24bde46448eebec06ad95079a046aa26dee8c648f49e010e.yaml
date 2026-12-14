@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -36,36 +36,6 @@ driver_detail:
     Authentihash:
       SHA1: 485c0b9710a196c7177b99ee95e5ddb35b26ddd1
       SHA256: 96ee751f7c38731e97773e07e0f13f4dd361af9aaa1d30b41652c2e6efc3fb3e
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: dbutil.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 485c0b9710a196c7177b99ee95e5ddb35b26ddd1
-      SHA256: 96ee751f7c38731e97773e07e0f13f4dd361af9aaa1d30b41652c2e6efc3fb3e
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: dbutil.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: e3c1dd569aa4758552566b0213ee4d1fe6382c4b
-      SHA256: fe4270a61dbed978c28b2915fcc2826d011148dcb7533fa8bd072ddce5944cef
   - Company: ''
     Date: ''
     Description: ''
@@ -111,26 +81,18 @@ source_data:
         \        SHA256: 96ee751f7c38731e97773e07e0f13f4dd361af9aaa1d30b41652c2e6efc3fb3e\n-   Company:\
         \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: dbutil.sys\n    MachineType:\
         \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
-        \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 485c0b9710a196c7177b99ee95e5ddb35b26ddd1\n\
-        \        SHA256: 96ee751f7c38731e97773e07e0f13f4dd361af9aaa1d30b41652c2e6efc3fb3e\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: dbutil.sys\n    MachineType:\
-        \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
-        \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: e3c1dd569aa4758552566b0213ee4d1fe6382c4b\n\
-        \        SHA256: fe4270a61dbed978c28b2915fcc2826d011148dcb7533fa8bd072ddce5944cef\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: dbutil.sys\n    MachineType:\
-        \ ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher: ''\n \
         \   Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: e3c1dd569aa4758552566b0213ee4d1fe6382c4b\n\
         \        SHA256: fe4270a61dbed978c28b2915fcc2826d011148dcb7533fa8bd072ddce5944cef\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -139,7 +101,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -148,7 +110,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -156,13 +118,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:843beaed591a8e2b51c529a4d2e50c448c4be280d8a6600f3a3d1742a19cdfaa
+    LOLDrivers: sha256:21b1b80ca1671990355255cd6d08db04c9faf82d90cb4bdc0d1ea74844a72806

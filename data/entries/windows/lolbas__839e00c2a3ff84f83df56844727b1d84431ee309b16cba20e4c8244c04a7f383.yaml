@@ -13,7 +13,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1548.002
 opsec:
@@ -61,7 +61,7 @@ source_data:
       document_sha256: sha256:7598b78d4d6efdf8ea97c9ded08ba6db8a093a59544b87d5415204411537eaac
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Iscsicpl/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
@@ -105,6 +105,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:a7bc47233c2699d71c3ac6697f54b44abc6291de8d972c4d0731ecfd3879537a

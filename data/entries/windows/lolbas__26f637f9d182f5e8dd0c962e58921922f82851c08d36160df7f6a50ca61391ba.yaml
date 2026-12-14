@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1105
 opsec:
@@ -63,7 +63,7 @@ source_data:
       document_sha256: sha256:c417727d23b4917f2d2edeeb2ca972cb279e7145d8e6b9264e6a36a983239bd4
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/OneDriveStandaloneUpdater/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: file-download
@@ -100,6 +100,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:6811c5329926e207248d7d9932265ed30d0f8dc0c15b5a73994d4e6f670bd50e

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1003.003
 opsec:
@@ -60,7 +60,7 @@ source_data:
       document_sha256: sha256:8732843445f579bbd8786b5c06160f5ebea03e32b5347dc9a3774e0f5c429280
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Wbadmin/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: credential-dump
@@ -97,6 +97,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:b3aa59776e053403814b2ccf020c4d5754fb33776c63fc94cef282841cd9f129

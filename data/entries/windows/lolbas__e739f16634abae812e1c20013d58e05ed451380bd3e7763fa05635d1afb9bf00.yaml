@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1218
 opsec:
@@ -56,7 +56,7 @@ source_data:
       document_sha256: sha256:51b8e76309856012da727e66d1641dc2f47fbab58cefd07e9d436ff40cacd790
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Scriptrunner/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -93,6 +93,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:5603705d11d363f92f2f1038bd3bced3b1db2580aa38ce4b05e755903d6bb538

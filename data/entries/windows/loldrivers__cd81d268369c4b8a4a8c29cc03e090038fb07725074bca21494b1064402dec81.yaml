@@ -13,8 +13,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 aliases:
 - MpKslDrv.sys
 attack_techniques:
@@ -227,6 +227,13 @@ driver_detail:
         Issuer: C=US, ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft Windows Production
           PCA 2011
         Version: 1
+  - Filename: KSLDriver.sys
+    SHA256: d5764d24e78914ab2a9db6b24e323342d0b37998f43add1a9e49b00992b0d645
+    FileVersion: 1.1.0013.0
+    Company: Microsoft Corporation
+    Description: Microsoft-signed vulnerable driver identified by Flashpoint as the exact version and
+      SHA-256 used in the DefenderKiller proof of concept. Public report attribution only; no specimen
+      is bundled or independently verified here.
   sha256: 2b3195346d9b62b08bb61bb61f0da20b2abb0c726186c09a2e4fa926baacbfc5
   signer: Microsoft Corporation
   original_filename: KSLD.sys
@@ -249,6 +256,7 @@ references:
 - https://github.com/andreisss/KslDump
 - https://github.com/carved4/gokatz
 - https://github.com/Muz1K1zuM/kslkatz_bof
+- https://flashpoint.io/blog/defenderkiller-how-vulnerable-drivers-are-being-abused-to-disable-endpoint-security/
 tags:
 - windows
 - driver
@@ -270,9 +278,9 @@ source_data:
         \ Defender support driver for kernel memory reads\n    and credential-dumping support primitives.\n\
         \  Privileges: kernel\n  OperatingSystem: Windows 10, Windows 11\nResources:\n- https://fndsec.net/2025/04/20/uncovering-a-new-loldriver-kaslr-bypass-with-ksld-sys/\n\
         - https://github.com/Pumi96/DefenderDump\n- https://github.com/vergamota/KslKatz\n- https://github.com/andreisss/KslDump\n\
-        - https://github.com/carved4/gokatz\n- https://github.com/Muz1K1zuM/kslkatz_bof\nAcknowledgement:\n\
-        \  Person: Noam Pomerantz\n  Handle: Pumi96\nDetection: []\nKnownVulnerableSamples:\n- Filename:\
-        \ KslD.sys\n  MD5: b316425d6f200244a25bd7b9998d9c43\n  SHA1: b678371d2dac5ad2fcca014ded25e0cc7a74eed1\n\
+        - https://github.com/carved4/gokatz\n- https://github.com/Muz1K1zuM/kslkatz_bof\n- https://flashpoint.io/blog/defenderkiller-how-vulnerable-drivers-are-being-abused-to-disable-endpoint-security/\n\
+        Acknowledgement:\n  Person: Noam Pomerantz\n  Handle: Pumi96\nDetection: []\nKnownVulnerableSamples:\n\
+        - Filename: KslD.sys\n  MD5: b316425d6f200244a25bd7b9998d9c43\n  SHA1: b678371d2dac5ad2fcca014ded25e0cc7a74eed1\n\
         \  SHA256: 2b3195346d9b62b08bb61bb61f0da20b2abb0c726186c09a2e4fa926baacbfc5\n  Imphash: f202af7ca75a2191538cd0a107201e7a\n\
         \  Authentihash:\n    MD5: 4e1f15c5d292c7fee5ce8d1e9b5b03e3\n    SHA1: e0c981c2341a425f6fd21bcd469e038a4c5da5f9\n\
         \    SHA256: 5bfc550dcbf7ea19663a3e1db089aa247c372372d00b09e60e047b401df1daf2\n  RichPEHeaderHash:\n\
@@ -329,17 +337,21 @@ source_data:
         \        SHA384: 4f9a02c3eac5e83c38074d54c0bf270e03a1d668e0001c9812c509eb08a19075ee778a7630e65598e4608fc66e2d1c66\n\
         \    Signer:\n    - SerialNumber: 33000004a882e6b8ac1c5d5ff00000000004a8\n      Issuer: C=US,\
         \ ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft\n        Windows Production\
-        \ PCA 2011\n      Version: 1\n"
+        \ PCA 2011\n      Version: 1\n- Filename: KSLDriver.sys\n  SHA256: d5764d24e78914ab2a9db6b24e323342d0b37998f43add1a9e49b00992b0d645\n\
+        \  FileVersion: 1.1.0013.0\n  Company: Microsoft Corporation\n  Description: Microsoft-signed\
+        \ vulnerable driver identified by Flashpoint as the exact\n    version and SHA-256 used in the\
+        \ DefenderKiller proof of concept. Public report\n    attribution only; no specimen is bundled\
+        \ or independently verified here.\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -347,7 +359,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -356,7 +368,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -364,7 +376,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -373,7 +385,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -381,13 +393,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:9c9ca006de2d86de6bd412d42fbaff5ef2bf96d6b96fe23024fe032cb5d1c1dc
+    LOLDrivers: sha256:436d5615d50dcf993d4bf72c80e9625831e29b62eb74b0f3de2ea29e1adc7e11

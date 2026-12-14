@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 aliases:
 - mscopilot_proxy
 attack_techniques:
@@ -51,7 +51,7 @@ source_data:
       document_sha256: sha256:5cd225710915b0a960a76bd755effcaca690fb0d67d1eb0c3ac36cfd700e256c
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/Mscopilot_proxy/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -88,6 +88,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:794a3e854b60db5db8c8a03b5dbafc0a30b45f6dccb1c186f42dc2b4e14006d2

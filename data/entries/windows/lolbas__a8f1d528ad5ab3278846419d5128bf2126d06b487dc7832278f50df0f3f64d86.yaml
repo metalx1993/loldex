@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 aliases:
 - microsoft.workflow.compiler
 attack_techniques:
@@ -79,7 +79,7 @@ source_data:
       document_sha256: sha256:43d148c0d9448a3e9bf5becdac3f6556b00294c4ec69b301c74faa7240ce197b
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Microsoft.Workflow.Compiler/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -116,6 +116,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:3fa7a83ec75ba2f3f3103090db6c99b17cb4eaffaa176d6737e5c8107df4f9f7

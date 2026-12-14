@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 aliases:
 - PSKMAD.sys
 - Panda Kernel Memory Access Driver
@@ -487,6 +487,74 @@ driver_detail:
         Issuer: C=US, ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft Windows Third Party
           Component CA 2014
         Version: 1
+  - Filename: pskmad_64.sys
+    FileVersion: 1.1.0.21
+    SHA256: 2dd05470567e6d101505a834f52d5f46e0d0a0b57d05b9126bbe5b39ccb6af68
+    Description: Sophos X-Ops identifies this exact affected file in its disclosure. Report-attributed
+      raw hash only. No specimen or Authenticode digest was independently verified.
+    Source: https://www.sophos.com/en-us/blog/multiple-vulnerabilities-discovered-in-widely-used-security-driver
+  - Filename: ''
+    OriginalFilename: PSKMAD_64
+    InternalName: PSKMAD_64
+    FileVersion: 1.1.0.21
+    Product: Panda Technologies
+    MachineType: AMD64
+    Filesize: 72792
+    SHA256: 951fca51fce38de8bd05dd0da0c6e413f8f833872ffe1f234128d755bf2c3860
+    Description: This exact file and the SHA-256 named by Sophos X-Ops have matching Authenticode SHA-256
+      values and embedded 1.1.0.21 versions. Sophos does not list this file's raw SHA-256. The image match
+      is not evidence of Windows trust or of use in a specific incident.
+    Source: https://www.sophos.com/en-us/blog/multiple-vulnerabilities-discovered-in-widely-used-security-driver
+    MetadataEvidence:
+      DetectionScope: context-only
+      Provenance: Repository static metadata extractor run on the SHA-256-verified file. PE fields and
+        Authenticode SHA-256 were cross-checked with the file report.
+      EmbeddedLeafThumbprintMatchesSigningReport: true
+      MatchingSampleSHA256: 2dd05470567e6d101505a834f52d5f46e0d0a0b57d05b9126bbe5b39ccb6af68
+      AuthenticodeSHA256: e9c738810c8ac58c3dbdd81a9624ac79b8caf0dcd0d43d69e7c01310164915d1
+      AdditionalRawDigests:
+        MD5: d1e142b49ca0e39bc3ebbfbf209454d2
+        SHA1: 561f2614e919e2371f504920a30423af9d5e091f
+      PEHeaderTimestampUTC: '2019-02-20T13:14:22+00:00'
+      ImportTableMD5: fd6f187973877c1a6575a7291b30f617
+      Sections:
+        .text:
+          RawSize: 34304
+          VirtualSize: 33987
+        .rdata:
+          RawSize: 3584
+          VirtualSize: 3572
+        .data:
+          RawSize: 1024
+          VirtualSize: 1216
+        .pdata:
+          RawSize: 1536
+          VirtualSize: 1416
+        PAGE:
+          RawSize: 8192
+          VirtualSize: 7756
+        INIT:
+          RawSize: 3584
+          VirtualSize: 3288
+        .rsrc:
+          RawSize: 1024
+          VirtualSize: 872
+        .reloc:
+          RawSize: 512
+          VirtualSize: 108
+      SigningReport:
+        StatusReported: Signed
+        SigningDateReported: 02:10 PM 02/20/2019
+        Subject: Panda Security S.L.
+        Issuer: DigiCert Assured ID Code Signing CA-1
+        Thumbprint: 1CE16F8F67DA0A8C48D5921E6FB7A29EF8ECEDC1
+        SerialNumber: 0B 0F 3B B5 81 D4 4B 78 5B A9 54 18 BB 56 71 F8
+        Algorithm: sha1RSA
+        ValidFromReported: 12:00 AM 02/22/2017
+        ValidToReported: 12:00 PM 12/31/2019
+        CertificateStatusReported: This certificate or one of the certificates in the certificate chain
+          is not time valid.
+        Scope: Reported signing metadata only. It does not establish current trust or loadability.
   sha256: 7f9a397038732678c52a73e5e2238ab3619e3c1fcb2ce41efc8e5bd38d77f83e
   signer: Panda Security, S.L.
   original_filename: PSKMAD_64
@@ -670,17 +738,45 @@ source_data:
         \        SHA384: 260ad59ba706420f68ba212931153bd89f760c464b21be55fba9d014fff322407859d4ebfb78ea9a3330f60dc9821a63\n\
         \    Signer:\n    - SerialNumber: 330000000cd4840c29fd1712a000000000000c\n      Issuer: C=US,\
         \ ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft\n        Windows Third Party\
-        \ Component CA 2014\n      Version: 1\n"
+        \ Component CA 2014\n      Version: 1\n- Filename: pskmad_64.sys\n  FileVersion: 1.1.0.21\n  SHA256:\
+        \ 2dd05470567e6d101505a834f52d5f46e0d0a0b57d05b9126bbe5b39ccb6af68\n  Description: Sophos X-Ops\
+        \ identifies this exact affected file in its disclosure.\n    Report-attributed raw hash only.\
+        \ No specimen or Authenticode digest was independently verified.\n  Source: https://www.sophos.com/en-us/blog/multiple-vulnerabilities-discovered-in-widely-used-security-driver\n\
+        - Filename: ''\n  OriginalFilename: PSKMAD_64\n  InternalName: PSKMAD_64\n  FileVersion: 1.1.0.21\n\
+        \  Product: Panda Technologies\n  MachineType: AMD64\n  Filesize: 72792\n  SHA256: 951fca51fce38de8bd05dd0da0c6e413f8f833872ffe1f234128d755bf2c3860\n\
+        \  Description: This exact file and the SHA-256 named by Sophos X-Ops have matching Authenticode\n\
+        \    SHA-256 values and embedded 1.1.0.21 versions. Sophos does not list this file's raw\n   \
+        \ SHA-256. The image match is not evidence of Windows trust or of use in a specific incident.\n\
+        \  Source: https://www.sophos.com/en-us/blog/multiple-vulnerabilities-discovered-in-widely-used-security-driver\n\
+        \  MetadataEvidence:\n    DetectionScope: context-only\n    Provenance: Repository static metadata\
+        \ extractor run on the SHA-256-verified file.\n      PE fields and Authenticode SHA-256 were cross-checked\
+        \ with the file report.\n    EmbeddedLeafThumbprintMatchesSigningReport: true\n    MatchingSampleSHA256:\
+        \ 2dd05470567e6d101505a834f52d5f46e0d0a0b57d05b9126bbe5b39ccb6af68\n    AuthenticodeSHA256: e9c738810c8ac58c3dbdd81a9624ac79b8caf0dcd0d43d69e7c01310164915d1\n\
+        \    AdditionalRawDigests:\n      MD5: d1e142b49ca0e39bc3ebbfbf209454d2\n      SHA1: 561f2614e919e2371f504920a30423af9d5e091f\n\
+        \    PEHeaderTimestampUTC: '2019-02-20T13:14:22+00:00'\n    ImportTableMD5: fd6f187973877c1a6575a7291b30f617\n\
+        \    Sections:\n      .text:\n        RawSize: 34304\n        VirtualSize: 33987\n      .rdata:\n\
+        \        RawSize: 3584\n        VirtualSize: 3572\n      .data:\n        RawSize: 1024\n     \
+        \   VirtualSize: 1216\n      .pdata:\n        RawSize: 1536\n        VirtualSize: 1416\n     \
+        \ PAGE:\n        RawSize: 8192\n        VirtualSize: 7756\n      INIT:\n        RawSize: 3584\n\
+        \        VirtualSize: 3288\n      .rsrc:\n        RawSize: 1024\n        VirtualSize: 872\n  \
+        \    .reloc:\n        RawSize: 512\n        VirtualSize: 108\n    SigningReport:\n      StatusReported:\
+        \ Signed\n      SigningDateReported: 02:10 PM 02/20/2019\n      Subject: Panda Security S.L.\n\
+        \      Issuer: DigiCert Assured ID Code Signing CA-1\n      Thumbprint: 1CE16F8F67DA0A8C48D5921E6FB7A29EF8ECEDC1\n\
+        \      SerialNumber: 0B 0F 3B B5 81 D4 4B 78 5B A9 54 18 BB 56 71 F8\n      Algorithm: sha1RSA\n\
+        \      ValidFromReported: 12:00 AM 02/22/2017\n      ValidToReported: 12:00 PM 12/31/2019\n  \
+        \    CertificateStatusReported: This certificate or one of the certificates in the certificate\n\
+        \        chain is not time valid.\n      Scope: Reported signing metadata only. It does not establish\
+        \ current trust or loadability.\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -689,7 +785,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -698,7 +794,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -706,13 +802,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:918397c4eb4c47a843020c811d2f293ff7759cb02b60da35de6cc10f10dbd0df
+    LOLDrivers: sha256:666f9f9831db4104fdf5ebf48166930aba1d90d8ea3f96ddd4c3cb22dd727d08

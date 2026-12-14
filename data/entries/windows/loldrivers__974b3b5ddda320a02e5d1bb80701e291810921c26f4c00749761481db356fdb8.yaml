@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -219,6 +219,22 @@ driver_detail:
         Version: 1
     LoadsDespiteHVCI: 'FALSE'
     Imphash: fd295cdeb4c0d5d8f45aaa5c66357108
+  - Filename: aida64.sys
+    SHA256: 27375351b4a723465f937866f0ffc86e8e612b093673ee25ccf0b7ea803f888f
+    Description: The submitter identifies this file as aida64.sys. Microsoft independently lists the exact
+      reported digest in the display names of deny rules ID_DENY_KERNELD_24 and ID_DENY_KERNELD_25 in
+      policy 10.0.29545.0. This is a report-attributed raw hash, not either rule's PE hash. No specimen,
+      Authenticode digest, or affected product version was independently verified.
+    Source: https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-driver-block-rules
+  - Filename: kerneld.x64
+    Product: AIDA64 Extreme
+    ProductVersion: 7.00.6742 Beta
+    SHA256: eba3233869c744271d5c22e4c1011ce866987d444a00bb78e4089637b7ed794b
+    Description: Original research cited by CVE-2024-26507 identifies this exact kerneld.x64 digest in
+      AIDA64 Extreme 7.00.6742 Beta. The submitter also reports it as aida64x.sys. The version identifies
+      the product release, not an independently verified driver-file version. Report-attributed raw hash
+      only. No specimen or Authenticode digest was independently verified.
+    Source: https://www.cve.org/CVERecord?id=CVE-2024-26507
   sha256: 7790ab2136def33afc6c86d64da81c2e1bc25d34e33282c987961cdaa87e4330
   command_metadata:
   - Command: sc.exe create AIDA64Driver binPath=C:\windows\temp\AIDA64Driver.sys type=kernel && sc.exe
@@ -232,6 +248,8 @@ driver_detail:
 references:
 - https://github.com/magicsword-io/LOLDrivers/issues/325
 - https://github.com/KeServiceDescriptorTable/vulnerable-drivers
+- https://www.cve.org/CVERecord?id=CVE-2024-26507
+- https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-driver-block-rules
 tags:
 - windows
 - driver
@@ -248,7 +266,11 @@ source_data:
         \ from the KeServiceDescriptorTable/vulnerable-drivers\n    repository. The driver exposes dangerous\
         \ kernel primitives to usermode.\n  Usecase: Elevate privileges\n  Privileges: kernel\n  OperatingSystem:\
         \ Windows 10\nResources:\n- https://github.com/magicsword-io/LOLDrivers/issues/325\n- https://github.com/KeServiceDescriptorTable/vulnerable-drivers\n\
-        Detection: []\nAcknowledgement:\n  Person: ''\n  Handle: '@rainbowdynamix, @DbgPrint'\nKnownVulnerableSamples:\n\
+        - https://www.cve.org/CVERecord?id=CVE-2024-26507\n- https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-driver-block-rules\n\
+        Detection: []\nAcknowledgement:\n  Person: ''\n  Handle: '@rainbowdynamix, @DbgPrint'\nResearchEvidence:\n\
+        \  CVEContext: The CVE-2024-26507 CNA record references this catalog entry and\n    describes\
+        \ affected AIDA64 product releases through 7.00.6742. The sample\n    notes distinguish product\
+        \ release information from driver-file version\n    and report-attributed identity.\nKnownVulnerableSamples:\n\
         - Filename: AIDA64Driver.sys\n  MD5: 3f053c140e788ae8c230be5b741dc260\n  SHA1: 52626d3ebd1576c6475c45dc511098da37e9beea\n\
         \  SHA256: 7790ab2136def33afc6c86d64da81c2e1bc25d34e33282c987961cdaa87e4330\n  Signature: ''\n\
         \  Date: ''\n  Publisher: ''\n  Company: ''\n  Description: ''\n  Product: ''\n  ProductVersion:\
@@ -322,17 +344,28 @@ source_data:
         \    Signer:\n    - SerialNumber: 3439a0caa1ee5c4a5b4f5dac1fb69469\n      Issuer: C=US, O=VeriSign,\
         \ Inc., OU=VeriSign Trust Network, OU=Terms of use at\n        https://www.verisign.com/rpa (c)10,\
         \ CN=VeriSign Class 3 Code Signing 2010\n        CA\n      Version: 1\n  LoadsDespiteHVCI: 'FALSE'\n\
-        \  Imphash: fd295cdeb4c0d5d8f45aaa5c66357108\n"
+        \  Imphash: fd295cdeb4c0d5d8f45aaa5c66357108\n- Filename: aida64.sys\n  SHA256: 27375351b4a723465f937866f0ffc86e8e612b093673ee25ccf0b7ea803f888f\n\
+        \  Description: The submitter identifies this file as aida64.sys. Microsoft\n    independently\
+        \ lists the exact reported digest in the display names of\n    deny rules ID_DENY_KERNELD_24 and\
+        \ ID_DENY_KERNELD_25 in policy 10.0.29545.0.\n    This is a report-attributed raw hash, not either\
+        \ rule's PE hash.\n    No specimen, Authenticode digest, or affected product version was independently\
+        \ verified.\n  Source: https://learn.microsoft.com/en-us/windows/security/threat-protection/windows-defender-application-control/microsoft-recommended-driver-block-rules\n\
+        - Filename: kerneld.x64\n  Product: AIDA64 Extreme\n  ProductVersion: '7.00.6742 Beta'\n  SHA256:\
+        \ eba3233869c744271d5c22e4c1011ce866987d444a00bb78e4089637b7ed794b\n  Description: Original research\
+        \ cited by CVE-2024-26507 identifies this exact\n    kerneld.x64 digest in AIDA64 Extreme 7.00.6742\
+        \ Beta. The submitter also\n    reports it as aida64x.sys. The version identifies the product\
+        \ release,\n    not an independently verified driver-file version. Report-attributed\n    raw\
+        \ hash only. No specimen or Authenticode digest was independently verified.\n  Source: https://www.cve.org/CVERecord?id=CVE-2024-26507\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -341,7 +374,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -350,7 +383,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -358,13 +391,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:1a1b781ae724e64ee29c0aedce7bd755fbd3dbcf1adfee8cb61e9b9924c09984
+    LOLDrivers: sha256:f20169a0989f043ad866624eae6207be56c33d4f44107cf6658fbc5481fa2826

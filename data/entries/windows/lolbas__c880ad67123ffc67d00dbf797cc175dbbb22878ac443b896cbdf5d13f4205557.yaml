@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1218
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:59b6176322b25a62bbf47b61f335b801e1430ffbe0353e72dcfa9013ad301fd2
     upstream_url: https://lolbas-project.github.io/lolbas/OtherMSBinaries/vsls-agent/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:4edb6a6c144298cefc95446b21aff4110db6dd4410473afc970a33206c9e0957

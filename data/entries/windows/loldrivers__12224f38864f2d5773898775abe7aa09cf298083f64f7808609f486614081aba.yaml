@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -239,6 +239,65 @@ driver_detail:
       - SerialNumber: 093f6320f02a758f911aaa408c245b99
         Issuer: CN=Thawte Timestamping CA,OU=Thawte Certification,O=Thawte,L=Durbanville,ST=Western Cape,C=ZA
         Version: 1
+  - Filename: ''
+    OriginalFilename: K7RKScan
+    InternalName: K7RKScan.sys
+    FileVersion: 15.1.0.6
+    Product: K7RKScan
+    MachineType: AMD64
+    Filesize: 27936
+    SHA256: ae9f7fce57c7b928e659dccf0e00fa79cd9cd61a106f18d4e03f92dc3a03c295
+    Description: Symantec lists this SHA-256 as a vulnerable driver. Its Authenticode SHA-256 matches
+      the PE image covered by the catalogued K7RKScan 15.1.0.6 sample. The filename is the embedded internal
+      name. This is not evidence that the exact file was loaded in the featured incident.
+    Source: https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure
+    MetadataEvidence:
+      DetectionScope: context-only
+      Provenance: Repository static metadata extractor run on the SHA-256-verified file. PE fields and
+        Authenticode SHA-256 were cross-checked with the file report.
+      EmbeddedLeafThumbprintMatchesSigningReport: true
+      MatchingSampleSHA256: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877
+      AuthenticodeSHA256: 80c6fe45459a08cb5ac7485c23ee3b015fade4c580923baf69e3d5f704cde258
+      AdditionalRawDigests:
+        MD5: 236d499b4aca73da7865947cae8b8340
+        SHA1: 98c1591059a3454be9bdadf33e4f59eb43328a35
+      PEHeaderTimestampUTC: '2015-02-07T11:54:22+00:00'
+      ImportTableMD5: 1398f66d7e712e0d8ec9238cbb4a30da
+      Sections:
+        .text:
+          RawSize: 12288
+          VirtualSize: 12020
+        .rdata:
+          RawSize: 1536
+          VirtualSize: 1084
+        .data:
+          RawSize: 512
+          VirtualSize: 445
+        .pdata:
+          RawSize: 512
+          VirtualSize: 348
+        INIT:
+          RawSize: 1536
+          VirtualSize: 1342
+        .rsrc:
+          RawSize: 1024
+          VirtualSize: 1016
+        .reloc:
+          RawSize: 512
+          VirtualSize: 60
+      SigningReport:
+        StatusReported: Signed
+        SigningDateReported: 11:58 AM 02/07/2015
+        Subject: K7 Computing Pvt Ltd
+        Issuer: VeriSign Class 3 Code Signing 2010 CA
+        Thumbprint: 45F8671503A67F3FCA3A7311891C988F9CCBFAB7
+        SerialNumber: 09 3F 63 20 F0 2A 75 8F 91 1A AA 40 8C 24 5B 99
+        Algorithm: sha1RSA
+        ValidFromReported: 12:00 AM 10/08/2012
+        ValidToReported: 11:59 PM 11/07/2015
+        CertificateStatusReported: This certificate or one of the certificates in the certificate chain
+          is not time valid.
+        Scope: Reported signing metadata only. It does not establish current trust or loadability.
   sha256: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877
   signer: K7 Computing Pvt. Ltd.
   original_filename: K7RKScan
@@ -252,6 +311,7 @@ driver_detail:
   category: vulnerable driver
 references:
 - https://github.com/BlackSnufkin/BYOVD
+- https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure
 tags:
 - windows
 - driver
@@ -266,36 +326,36 @@ source_data:
         \ K7RKScan.sys\n    binPath=C:\\windows\\temp\\K7RKScan.sys\n    type=kernel && sc.exe start K7RKScan.sys\n\
         \  Description: Driver can be used to load unsigned drivers\n  Usecase: Elevate privileges\n \
         \ Privileges: kernel\n  OperatingSystem: Windows 10\nResources:\n- https://github.com/BlackSnufkin/BYOVD\n\
-        Acknowledgement:\n  Person: ''\n  Handle: ''\nDetection: []\nKnownVulnerableSamples:\n- Filename:\
-        \ b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877\n  MD5: 9b04a93e05ccff94667f04bffa7af600\n\
-        \  SHA1: 468121e7d6952799f92940677268937c4c5f92ed\n  SHA256: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877\n\
-        \  Filesize: 27936\n  Signature: ''\n  Date: ''\n  Publisher: ''\n  Company: K7 Computing Pvt.\
-        \ Ltd.\n  Description: K7RKScan Kernel Module\n  Product: K7RKScan\n  ProductVersion: '15.1'\n\
-        \  FileVersion: 15.1.0.6\n  MachineType: AMD64\n  OriginalFilename: K7RKScan\n  InternalName:\
-        \ K7RKScan.sys\n  Copyright: Copyright (C) 2003-2015 K7 Computing Pvt. Ltd.\n  Imports:\n  - ntoskrnl.exe\n\
-        \  ExportedFunctions: ''\n  ImportedFunctions:\n  - ExAllocatePoolWithTag\n  - IoDeleteSymbolicLink\n\
-        \  - ExFreePoolWithTag\n  - RtlInitUnicodeString\n  - IoDeleteDevice\n  - KeDelayExecutionThread\n\
-        \  - MmMapLockedPagesSpecifyCache\n  - IofCompleteRequest\n  - PsGetVersion\n  - IoCreateSymbolicLink\n\
-        \  - IoCreateDevice\n  - MmGetSystemRoutineAddress\n  - strncmp\n  - PsLookupProcessByProcessId\n\
-        \  - ZwClose\n  - PsInitialSystemProcess\n  - MmIsAddressValid\n  - ObfDereferenceObject\n  -\
-        \ ZwTerminateProcess\n  - ObOpenObjectByPointer\n  - KeClearEvent\n  - IoGetBaseFileSystemDeviceObject\n\
-        \  - IoBuildSynchronousFsdRequest\n  - ZwQuerySymbolicLinkObject\n  - KeSetEvent\n  - KeInitializeEvent\n\
-        \  - ZwOpenSymbolicLinkObject\n  - IoFreeMdl\n  - IoGetDeviceObjectPointer\n  - KeWaitForSingleObject\n\
-        \  - IoFreeIrp\n  - MmProbeAndLockPages\n  - IoAllocateIrp\n  - MmUnlockPages\n  - IoAllocateMdl\n\
-        \  - IofCallDriver\n  - KeBugCheckEx\n  - DbgPrint\n  - RtlAnsiCharToUnicodeChar\n  - __C_specific_handler\n\
-        \  PDBPath: ''\n  Authentihash:\n    MD5: 07f6aceaf0ebe5f41d9c118b42e3ecdd\n    SHA1: a3cc953a0335009bc090b23cd0afd51cb932e97a\n\
-        \    SHA256: 80c6fe45459a08cb5ac7485c23ee3b015fade4c580923baf69e3d5f704cde258\n  Imphash: 1398f66d7e712e0d8ec9238cbb4a30da\n\
-        \  RichPEHeaderHash:\n    MD5: 197a4908235e269c60874fbbfc961e93\n    SHA1: 6a0b432167a26b46900aa69a0d9ebbfea552ea6f\n\
-        \    SHA256: 95315853082be3867f961a74efd56c4ca7119f5e14e4ad92209cb24b956b42d8\n  Sections:\n \
-        \   .text:\n      Entropy: 6.206833962264526\n      Virtual Size: '0x2ef4'\n    .rdata:\n    \
-        \  Entropy: 4.604457494556035\n      Virtual Size: '0x43c'\n    .data:\n      Entropy: 0.6018470750653074\n\
-        \      Virtual Size: '0x1bd'\n    .pdata:\n      Entropy: 3.8950438389742406\n      Virtual Size:\
-        \ '0x15c'\n    INIT:\n      Entropy: 5.051007681084712\n      Virtual Size: '0x53e'\n    .rsrc:\n\
-        \      Entropy: 3.3025026102479993\n      Virtual Size: '0x3f8'\n    .reloc:\n      Entropy: 0.6941585103280635\n\
-        \      Virtual Size: '0x3c'\n  MagicHeader: 50 45 0 0\n  CreationTimestamp: '2015-02-07 04:54:22'\n\
-        \  Signatures:\n  - CertificatesInfo: ''\n    SignerInfo: ''\n    Certificates:\n    - Subject:\
-        \ CN=Symantec Time Stamping Services CA , G2,O=Symantec Corporation,C=US\n      ValidFrom: '2012-12-21\
-        \ 00:00:00'\n      ValidTo: '2020-12-30 23:59:59'\n      Signature: 03099b8f79ef7f5930aaef68b5fae3091dbb4f82065d375fa6529f168dea1c9209446ef56deb587c30e8f9698d23730b126f47a9ae3911f82ab19bb01ac38eeb599600adce0c4db2d031a6085c2a7afce27a1d574ca86518e979406225966ec7c7376a8321088e41eaddd9573f1d7749872a16065ea6386a2212a35119837eb6\n\
+        - https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure\nAcknowledgement:\n\
+        \  Person: ''\n  Handle: ''\nDetection: []\nKnownVulnerableSamples:\n- Filename: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877\n\
+        \  MD5: 9b04a93e05ccff94667f04bffa7af600\n  SHA1: 468121e7d6952799f92940677268937c4c5f92ed\n \
+        \ SHA256: b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877\n  Filesize: 27936\n\
+        \  Signature: ''\n  Date: ''\n  Publisher: ''\n  Company: K7 Computing Pvt. Ltd.\n  Description:\
+        \ K7RKScan Kernel Module\n  Product: K7RKScan\n  ProductVersion: '15.1'\n  FileVersion: 15.1.0.6\n\
+        \  MachineType: AMD64\n  OriginalFilename: K7RKScan\n  InternalName: K7RKScan.sys\n  Copyright:\
+        \ Copyright (C) 2003-2015 K7 Computing Pvt. Ltd.\n  Imports:\n  - ntoskrnl.exe\n  ExportedFunctions:\
+        \ ''\n  ImportedFunctions:\n  - ExAllocatePoolWithTag\n  - IoDeleteSymbolicLink\n  - ExFreePoolWithTag\n\
+        \  - RtlInitUnicodeString\n  - IoDeleteDevice\n  - KeDelayExecutionThread\n  - MmMapLockedPagesSpecifyCache\n\
+        \  - IofCompleteRequest\n  - PsGetVersion\n  - IoCreateSymbolicLink\n  - IoCreateDevice\n  - MmGetSystemRoutineAddress\n\
+        \  - strncmp\n  - PsLookupProcessByProcessId\n  - ZwClose\n  - PsInitialSystemProcess\n  - MmIsAddressValid\n\
+        \  - ObfDereferenceObject\n  - ZwTerminateProcess\n  - ObOpenObjectByPointer\n  - KeClearEvent\n\
+        \  - IoGetBaseFileSystemDeviceObject\n  - IoBuildSynchronousFsdRequest\n  - ZwQuerySymbolicLinkObject\n\
+        \  - KeSetEvent\n  - KeInitializeEvent\n  - ZwOpenSymbolicLinkObject\n  - IoFreeMdl\n  - IoGetDeviceObjectPointer\n\
+        \  - KeWaitForSingleObject\n  - IoFreeIrp\n  - MmProbeAndLockPages\n  - IoAllocateIrp\n  - MmUnlockPages\n\
+        \  - IoAllocateMdl\n  - IofCallDriver\n  - KeBugCheckEx\n  - DbgPrint\n  - RtlAnsiCharToUnicodeChar\n\
+        \  - __C_specific_handler\n  PDBPath: ''\n  Authentihash:\n    MD5: 07f6aceaf0ebe5f41d9c118b42e3ecdd\n\
+        \    SHA1: a3cc953a0335009bc090b23cd0afd51cb932e97a\n    SHA256: 80c6fe45459a08cb5ac7485c23ee3b015fade4c580923baf69e3d5f704cde258\n\
+        \  Imphash: 1398f66d7e712e0d8ec9238cbb4a30da\n  RichPEHeaderHash:\n    MD5: 197a4908235e269c60874fbbfc961e93\n\
+        \    SHA1: 6a0b432167a26b46900aa69a0d9ebbfea552ea6f\n    SHA256: 95315853082be3867f961a74efd56c4ca7119f5e14e4ad92209cb24b956b42d8\n\
+        \  Sections:\n    .text:\n      Entropy: 6.206833962264526\n      Virtual Size: '0x2ef4'\n   \
+        \ .rdata:\n      Entropy: 4.604457494556035\n      Virtual Size: '0x43c'\n    .data:\n      Entropy:\
+        \ 0.6018470750653074\n      Virtual Size: '0x1bd'\n    .pdata:\n      Entropy: 3.8950438389742406\n\
+        \      Virtual Size: '0x15c'\n    INIT:\n      Entropy: 5.051007681084712\n      Virtual Size:\
+        \ '0x53e'\n    .rsrc:\n      Entropy: 3.3025026102479993\n      Virtual Size: '0x3f8'\n    .reloc:\n\
+        \      Entropy: 0.6941585103280635\n      Virtual Size: '0x3c'\n  MagicHeader: 50 45 0 0\n  CreationTimestamp:\
+        \ '2015-02-07 04:54:22'\n  Signatures:\n  - CertificatesInfo: ''\n    SignerInfo: ''\n    Certificates:\n\
+        \    - Subject: CN=Symantec Time Stamping Services CA , G2,O=Symantec Corporation,C=US\n     \
+        \ ValidFrom: '2012-12-21 00:00:00'\n      ValidTo: '2020-12-30 23:59:59'\n      Signature: 03099b8f79ef7f5930aaef68b5fae3091dbb4f82065d375fa6529f168dea1c9209446ef56deb587c30e8f9698d23730b126f47a9ae3911f82ab19bb01ac38eeb599600adce0c4db2d031a6085c2a7afce27a1d574ca86518e979406225966ec7c7376a8321088e41eaddd9573f1d7749872a16065ea6386a2212a35119837eb6\n\
         \      SignatureAlgorithmOID: 1.2.840.113549.1.1.5\n      IsCertificateAuthority: true\n     \
         \ SerialNumber: 7e93ebfb7cc64e59ea4b9a77d406fc3b\n      Version: 3\n      CertificateType: CA\n\
         \      IsCodeSigning: false\n      IsCA: true\n      TBS:\n        MD5: d0785ad36e427c92b19f6826ab1e8020\n\
@@ -343,17 +403,41 @@ source_data:
         \        SHA384: bbda8407c4f9fc4e54d772f1c7fb9d30bc97e1f97ecd51c443063d1fa0644e266328781776cd5c44896c457c75f4d7da\n\
         \    Signer:\n    - SerialNumber: 093f6320f02a758f911aaa408c245b99\n      Issuer: CN=Thawte Timestamping\
         \ CA,OU=Thawte Certification,O=Thawte,L=Durbanville,ST=Western\n        Cape,C=ZA\n      Version:\
-        \ 1\nTags:\n- K7RKScan.sys\n"
+        \ 1\n- Filename: ''\n  OriginalFilename: K7RKScan\n  InternalName: K7RKScan.sys\n  FileVersion:\
+        \ 15.1.0.6\n  Product: K7RKScan\n  MachineType: AMD64\n  Filesize: 27936\n  SHA256: ae9f7fce57c7b928e659dccf0e00fa79cd9cd61a106f18d4e03f92dc3a03c295\n\
+        \  Description: Symantec lists this SHA-256 as a vulnerable driver. Its Authenticode SHA-256\n\
+        \    matches the PE image covered by the catalogued K7RKScan 15.1.0.6 sample. The filename\n \
+        \   is the embedded internal name. This is not evidence that the exact file was loaded\n    in\
+        \ the featured incident.\n  Source: https://www.security.com/threat-intelligence/warlock-ransomware-critical-infrastructure\n\
+        \  MetadataEvidence:\n    DetectionScope: context-only\n    Provenance: Repository static metadata\
+        \ extractor run on the SHA-256-verified file.\n      PE fields and Authenticode SHA-256 were cross-checked\
+        \ with the file report.\n    EmbeddedLeafThumbprintMatchesSigningReport: true\n    MatchingSampleSHA256:\
+        \ b16e217cdca19e00c1b68bdfb28ead53b20adeabd6edcd91542f9fbf48942877\n    AuthenticodeSHA256: 80c6fe45459a08cb5ac7485c23ee3b015fade4c580923baf69e3d5f704cde258\n\
+        \    AdditionalRawDigests:\n      MD5: 236d499b4aca73da7865947cae8b8340\n      SHA1: 98c1591059a3454be9bdadf33e4f59eb43328a35\n\
+        \    PEHeaderTimestampUTC: '2015-02-07T11:54:22+00:00'\n    ImportTableMD5: 1398f66d7e712e0d8ec9238cbb4a30da\n\
+        \    Sections:\n      .text:\n        RawSize: 12288\n        VirtualSize: 12020\n      .rdata:\n\
+        \        RawSize: 1536\n        VirtualSize: 1084\n      .data:\n        RawSize: 512\n      \
+        \  VirtualSize: 445\n      .pdata:\n        RawSize: 512\n        VirtualSize: 348\n      INIT:\n\
+        \        RawSize: 1536\n        VirtualSize: 1342\n      .rsrc:\n        RawSize: 1024\n     \
+        \   VirtualSize: 1016\n      .reloc:\n        RawSize: 512\n        VirtualSize: 60\n    SigningReport:\n\
+        \      StatusReported: Signed\n      SigningDateReported: 11:58 AM 02/07/2015\n      Subject:\
+        \ K7 Computing Pvt Ltd\n      Issuer: VeriSign Class 3 Code Signing 2010 CA\n      Thumbprint:\
+        \ 45F8671503A67F3FCA3A7311891C988F9CCBFAB7\n      SerialNumber: 09 3F 63 20 F0 2A 75 8F 91 1A\
+        \ AA 40 8C 24 5B 99\n      Algorithm: sha1RSA\n      ValidFromReported: 12:00 AM 10/08/2012\n\
+        \      ValidToReported: 11:59 PM 11/07/2015\n      CertificateStatusReported: This certificate\
+        \ or one of the certificates in the certificate\n        chain is not time valid.\n      Scope:\
+        \ Reported signing metadata only. It does not establish current trust or loadability.\nTags:\n\
+        - K7RKScan.sys\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -362,7 +446,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -371,7 +455,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -379,13 +463,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:81d7970cca34c540b22fac7b58679254f1ba3b51be0784b7ba6226e181f9ee89
+    LOLDrivers: sha256:88c4ec38eba6092a0d37f26a91adbb0545864107a46e6239965c8a2b93163181

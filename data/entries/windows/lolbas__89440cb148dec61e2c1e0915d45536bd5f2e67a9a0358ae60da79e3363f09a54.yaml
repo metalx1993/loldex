@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 aliases:
 - msedge_proxy
 attack_techniques:
@@ -54,7 +54,7 @@ source_data:
       document_sha256: sha256:30bb47c5eb241fe17446ce91aca58ece8816d7e810b84e186cde32a9bc260d26
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/msedge_proxy/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -91,6 +91,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:24f52ebb314dfe7bb62edbc0e909559c0460022038bfe3d61ffe0099cd7901c4

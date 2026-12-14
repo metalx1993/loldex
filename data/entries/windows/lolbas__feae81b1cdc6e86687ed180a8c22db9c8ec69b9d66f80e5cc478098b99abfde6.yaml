@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1216
 opsec:
@@ -60,7 +60,7 @@ source_data:
       document_sha256: sha256:24159aae99e112e8d9758c02f28bd28a1aa055634a1ce0157baf7bb94d4185c1
     upstream_url: https://lolbas-project.github.io/lolbas/Scripts/Manage-bde/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -97,6 +97,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:486d9e0983e2a385ced133c8da44bce5b1692c4044c12b9610bb5372dfcb8efb

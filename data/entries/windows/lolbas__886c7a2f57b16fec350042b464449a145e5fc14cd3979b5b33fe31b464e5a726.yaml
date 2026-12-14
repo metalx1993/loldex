@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1105
 opsec:
@@ -46,7 +46,7 @@ source_data:
       document_sha256: sha256:6ef4f262994b5b18ae99eea2987a125e96e12ec771bbd75b9ecde0edeb98a29b
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Ngen/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: file-download
@@ -83,6 +83,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:a28d15c6fe3325aec51f799571be33571d97dda7a67fce23b4c945b3b26dd575

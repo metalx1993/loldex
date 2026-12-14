@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -224,6 +224,21 @@ driver_detail:
           (c)09, CN=VeriSign Class 3 Code Signing 2009,2 CA
         Version: 1
     LoadsDespiteHVCI: 'FALSE'
+  - Filename: nvoclock.sys
+    SHA256: 9982ec95902abf9f6c9b63432d97079bdd98623a9fa8a2767e52fdf960b27864
+    Description: The reported file shares the Authenticode SHA-256 of the catalogued nvoclock.sys image.
+      This match does not establish signature trust or loadability.
+    Source: https://github.com/magicsword-io/LOLDrivers/pull/525
+    MetadataEvidence:
+      DetectionScope: context-only
+      Provenance: VirusTotal file report for this exact SHA-256.
+      MatchingSampleSHA256: b0dcdbdc62949c981c4fc04ccea64be008676d23506fc05637d9686151a4b77f
+      AuthenticodeSHA256: 6b3196a346973837242d92f3a0ff7bdc2485075d51de0b53650e4ef7348c7a83
+      FileVersion: 7.00.00
+      Size: 41632
+      AdditionalRawDigests:
+        MD5: 2a13408a9972e9fd987f6cfc422d36d5
+        SHA1: 257fe0a49fb96721a5ac8341e3bb656fd4322ac3
   sha256: b0dcdbdc62949c981c4fc04ccea64be008676d23506fc05637d9686151a4b77f
   signer: NVidia Corp.
   original_filename: nvoclock.sys
@@ -328,17 +343,25 @@ source_data:
         \        SHA384: 8450d31af22887ac50415c01d88f7eb6081b7044ab8f35ac0b63e09828786258e73fed98f37c99df6d5472b6a34f6db3\n\
         \    Signer:\n    - SerialNumber: 534abed0be56d9840dd12ddb84f8b031\n      Issuer: C=US, O=VeriSign,\
         \ Inc., OU=VeriSign Trust Network, OU=Terms of use at\n        https://www.verisign.com/rpa (c)09,\
-        \ CN=VeriSign Class 3 Code Signing 2009,2\n        CA\n      Version: 1\n  LoadsDespiteHVCI: 'FALSE'\n"
+        \ CN=VeriSign Class 3 Code Signing 2009,2\n        CA\n      Version: 1\n  LoadsDespiteHVCI: 'FALSE'\n\
+        - Filename: nvoclock.sys\n  SHA256: 9982ec95902abf9f6c9b63432d97079bdd98623a9fa8a2767e52fdf960b27864\n\
+        \  Description: The reported file shares the Authenticode SHA-256 of the catalogued\n    nvoclock.sys\
+        \ image. This match does not establish signature trust or loadability.\n  Source: https://github.com/magicsword-io/LOLDrivers/pull/525\n\
+        \  MetadataEvidence:\n    DetectionScope: context-only\n    Provenance: VirusTotal file report\
+        \ for this exact SHA-256.\n    MatchingSampleSHA256: b0dcdbdc62949c981c4fc04ccea64be008676d23506fc05637d9686151a4b77f\n\
+        \    AuthenticodeSHA256: 6b3196a346973837242d92f3a0ff7bdc2485075d51de0b53650e4ef7348c7a83\n  \
+        \  FileVersion: '7.00.00'\n    Size: 41632\n    AdditionalRawDigests:\n      MD5: 2a13408a9972e9fd987f6cfc422d36d5\n\
+        \      SHA1: 257fe0a49fb96721a5ac8341e3bb656fd4322ac3\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -347,7 +370,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -356,7 +379,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -364,13 +387,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:d00128209377256f09599e5c91aa264bcd56adde03d5875bab2bd56a0c772521
+    LOLDrivers: sha256:ece79f6dae377c85e5930b670fe31138d9742f37a2e64f0a566eabfd7ce35377

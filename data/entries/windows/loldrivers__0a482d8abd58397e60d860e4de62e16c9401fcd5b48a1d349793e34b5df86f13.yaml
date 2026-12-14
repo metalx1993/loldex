@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -37,36 +37,6 @@ driver_detail:
     Authentihash:
       SHA1: 08596732304351b311970ff96b21f451f23b1e25
       SHA256: 7b7e0e1453e733050b586a6fac91883dbb85ae0775c84c4ceb967cfc9b4efd10
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: fidpcidrv.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 08596732304351b311970ff96b21f451f23b1e25
-      SHA256: 7b7e0e1453e733050b586a6fac91883dbb85ae0775c84c4ceb967cfc9b4efd10
-  - Company: ''
-    Date: ''
-    Description: ''
-    FileVersion: ''
-    Filename: fidpcidrv.sys
-    MachineType: ''
-    OriginalFilename: ''
-    Product: ''
-    ProductVersion: ''
-    Publisher: ''
-    Signature: []
-    LoadsDespiteHVCI: 'FALSE'
-    Authentihash:
-      SHA1: 4789b910023a667bee70ff1f1a8f369cffb10fe8
-      SHA256: 7fb0f6fc5bdd22d53f8532cb19da666a77a66ffb1cf3919a2e22b66c13b415b7
   - Company: ''
     Date: ''
     Description: ''
@@ -113,26 +83,18 @@ source_data:
         \        SHA256: 7b7e0e1453e733050b586a6fac91883dbb85ae0775c84c4ceb967cfc9b4efd10\n-   Company:\
         \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: fidpcidrv.sys\n  \
         \  MachineType: ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher:\
-        \ ''\n    Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 08596732304351b311970ff96b21f451f23b1e25\n\
-        \        SHA256: 7b7e0e1453e733050b586a6fac91883dbb85ae0775c84c4ceb967cfc9b4efd10\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: fidpcidrv.sys\n  \
-        \  MachineType: ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher:\
-        \ ''\n    Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 4789b910023a667bee70ff1f1a8f369cffb10fe8\n\
-        \        SHA256: 7fb0f6fc5bdd22d53f8532cb19da666a77a66ffb1cf3919a2e22b66c13b415b7\n-   Company:\
-        \ ''\n    Date: ''\n    Description: ''\n    FileVersion: ''\n    Filename: fidpcidrv.sys\n  \
-        \  MachineType: ''\n    OriginalFilename: ''\n    Product: ''\n    ProductVersion: ''\n    Publisher:\
         \ ''\n    Signature: []\n    LoadsDespiteHVCI: 'FALSE'\n    Authentihash:\n        SHA1: 4789b910023a667bee70ff1f1a8f369cffb10fe8\n\
         \        SHA256: 7fb0f6fc5bdd22d53f8532cb19da666a77a66ffb1cf3919a2e22b66c13b415b7\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -141,7 +103,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -150,7 +112,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -158,13 +120,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:67e5768a02d762af1fbedab5d97e6d1ddce41eb92616826450091b8366260b33
+    LOLDrivers: sha256:b2034c93b0130d2389cf80b42a3a6e2dfd1b71b494bd609c78d25e6ed9e4c21f

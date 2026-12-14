@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1216
 opsec:
@@ -52,7 +52,7 @@ source_data:
       document_sha256: sha256:22db1b74bf7bfa4ea8b37978b2b5f266d8efc2c291a4dcee46453290c0bbdde5
     upstream_url: https://lolbas-project.github.io/lolbas/Scripts/pester/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -89,6 +89,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:1bf96cd9a7eeaaf8fa253c30a1f8cfcc37cd7253271d7c3b5d734ced1770d48a

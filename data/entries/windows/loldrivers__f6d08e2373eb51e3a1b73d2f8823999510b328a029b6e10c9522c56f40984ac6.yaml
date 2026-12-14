@@ -1,0 +1,287 @@
+id: loldrivers/24a64171-3bde-4c59-bf3d-4b2a1a42f180
+type: driver
+platform: windows
+name: AcFilter64.sys
+phases:
+- defense-evasion
+- privilege-escalation
+capabilities:
+- defense-evasion
+- privilege-escalation
+privilege_required: admin
+sources:
+- project: LOLDrivers
+  upstream_url: https://www.loldrivers.io
+  license: MIT
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
+opsec:
+  noise: medium
+driver_detail:
+  samples:
+  - Filename: AcFilter64.sys
+    MD5: e6630341799ba1a97ebd79592daa45ed
+    SHA1: 01c2163a7d1037eacb334398d4b20e78d58fa1f1
+    SHA256: b8228fa1995bef013cf4686f1cb25c02a3d5b5e82110d86b47f46755472d1db7
+    Signature:
+    - NetEase (Hangzhou) Network Co., Ltd
+    - DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+    - Microsoft Windows Hardware Compatibility Publisher
+    - Microsoft Windows Third Party Component CA 2014
+    Date: 03:24 AM 04/14/2026
+    Publisher: NetEase (Hangzhou) Network Co., Ltd
+    Company: Netease
+    Description: Netease AcFilter
+    Product: Netease AcFilter
+    ProductVersion: main.86ae06a
+    FileVersion: 2.0.1.7
+    MachineType: AMD64
+    OriginalFilename: AcFilter
+    Authentihash:
+      MD5: 24d7afef0a9d1eba508be0b05fac1f6b
+      SHA1: 36c3a83931992ebfefa8aa09360ef24d78c913c3
+      SHA256: 61adef19ec313c520963ec1bb6b9dc2f62df95ac7b50c380e8d5edd69ad679ff
+    InternalName: AcFilter
+    Copyright: (C) 2025 Netease Company. All rights reserved.
+    Imports:
+    - ntoskrnl.exe
+    - HAL.dll
+    ExportedFunctions: ''
+    PDBPath: ''
+  - Filename: AcFilter64.sys
+    MD5: 2c14c90437db69567ae223c062d67062
+    SHA1: 6aef925646da27914d9bc3af8fac689c80a88c67
+    SHA256: 64939e21c785d6a552162433e1d08bcb3d611a88b67d20660f23a9e7b80e1581
+    DetectionScope: context-only
+    ContextReason: Exact-sample vulnerable behavior is not established by the cited report; retained for
+      research only.
+    Signature:
+    - NetEase (Hangzhou) Network Co., Ltd
+    - DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+    - Microsoft Windows Hardware Compatibility Publisher
+    - Microsoft Windows Third Party Component CA 2014
+    Date: 08:19 AM 05/17/2024
+    Publisher: NetEase (Hangzhou) Network Co., Ltd
+    Company: Netease
+    Description: Netease AcFilter
+    Product: Netease AcFilter
+    ProductVersion: 4.1-23-g0b58199
+    FileVersion: 0b58199
+    MachineType: AMD64
+    OriginalFilename: AcFilter
+    Authentihash:
+      MD5: 2b583fa54210199caf77626897fcb0fa
+      SHA1: 95790dffa8e6eb61e1bf143dd7dc32a7dc08b648
+      SHA256: 8899c5f630ce77f57f19cb9334589e6bb584ad7979cc3c2cb2546ce6301205ff
+    InternalName: AcFilter
+    Copyright: (C) 2024 Netease Company. All rights reserved.
+    Imports:
+    - ntoskrnl.exe
+    - HAL.dll
+    ExportedFunctions: ''
+    PDBPath: ''
+  - Filename: AcFilter64.sys
+    MD5: b4e96a43c7cbdadb634de18970c4e1d2
+    SHA1: da1df1f9d3f9059bae44566ff930ba89effbfc28
+    SHA256: 6c2ef9f6ad0032f01d352b52d1a682b8d6d2cca0265ed6e949fde1be101616f7
+    DetectionScope: context-only
+    ContextReason: Exact-sample vulnerable behavior is not established by the cited report; retained for
+      research only.
+    Signature:
+    - NetEase (Hangzhou) Network Co., Ltd
+    - DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+    - Microsoft Windows Hardware Compatibility Publisher
+    - Microsoft Windows Third Party Component CA 2014
+    Date: 03:42 AM 05/16/2025
+    Publisher: NetEase (Hangzhou) Network Co., Ltd
+    Company: Netease
+    Description: Netease AcFilter
+    Product: Netease AcFilter
+    ProductVersion: 6_1-3-gad85c75
+    FileVersion: 2025.05.16.114105
+    MachineType: AMD64
+    OriginalFilename: AcFilter
+    Authentihash:
+      MD5: a4cc9c660bda4f00bd855552af23d311
+      SHA1: fc62489911c2099fbb70abf9d8e053a88a965bc4
+      SHA256: 620948754b1c31fe461f6e1a93c508cda25958e612f64fc3ad61b344fae89565
+    InternalName: AcFilter
+    Copyright: (C) 2025 Netease Company. All rights reserved.
+    Imports:
+    - ntoskrnl.exe
+    - HAL.dll
+    ExportedFunctions: ''
+    PDBPath: ''
+  - Filename: AcFilter64.sys
+    MD5: 73e311b7eeb6224ceabca4c8f9629032
+    SHA1: c5f512652d689300904e6d588864ccd84977a4a9
+    SHA256: 52ab9eb6279e2676045d78ab4a50c3ac1f2e8f038cb789ad1224f7d57c30d5c5
+    DetectionScope: context-only
+    ContextReason: Exact-sample vulnerable behavior is not established by the cited report; retained for
+      research only.
+    Signature:
+    - NetEase (Hangzhou) Network Co., Ltd
+    - DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1
+    - Microsoft Windows Hardware Compatibility Publisher
+    - Microsoft Windows Third Party Component CA 2014
+    Date: 05:20 AM 08/15/2025
+    Publisher: NetEase (Hangzhou) Network Co., Ltd
+    Company: Netease
+    Description: Netease AcFilter
+    Product: Netease AcFilter
+    ProductVersion: dev_7.75da96a
+    FileVersion: 7.75da96a
+    MachineType: AMD64
+    OriginalFilename: AcFilter
+    Authentihash:
+      MD5: 7406f403d06998028a7bfd766d5b31d5
+      SHA1: 47312f5e0233a60ff13dd2df5b70287e124d9984
+      SHA256: 42b68cf0eddc730ce776668559fb5c61f006d9cf6090c47002dc75625994c553
+    InternalName: AcFilter
+    Copyright: (C) 2025 Netease Company. All rights reserved.
+    Imports:
+    - ntoskrnl.exe
+    - HAL.dll
+    ExportedFunctions: ''
+    PDBPath: ''
+  sha256: b8228fa1995bef013cf4686f1cb25c02a3d5b5e82110d86b47f46755472d1db7
+  signer: Netease
+  original_filename: AcFilter
+  command_metadata:
+  - Command: ''
+    Description: Zhang Tingjia reports dangerous kernel operations through the AcFilter64 minifilter interface
+      and requires administrative access to its communication port. The linked researcher artifact matches
+      version 2.0.1.7; the other three samples lack exact-sample vulnerability evidence and remain context-only
+      research. Runtime behavior has not been independently reproduced here.
+    Usecase: Assess exposure to the exactly attributed driver sample and prioritize defensive remediation.
+    Privileges: Administrative access to the communication port is required by the cited report.
+    OperatingSystem: Windows 10, Windows 11
+  category: vulnerable driver
+references:
+- https://github.com/hax0r31337/vuln-driver-acfilter64/blob/a283e92949d5843eac2960acee303e9f4870f414/AcFilter64.sys
+- https://github.com/hax0r31337/vuln-driver-acfilter64
+tags:
+- windows
+- driver
+- byovd
+- loldrivers
+source_data:
+  LOLDrivers:
+    raw:
+      file: 24a64171-3bde-4c59-bf3d-4b2a1a42f180.yaml
+      document: "Id: 24a64171-3bde-4c59-bf3d-4b2a1a42f180\nTags:\n    - AcFilter64.sys\nAuthor: Zhang\
+        \ Tingjia\nCreated: '2026-11-08'\nMitreID: ''\nCategory: vulnerable driver\nVerified: 'FALSE'\n\
+        Commands:\n  Command: ''\n  Description: \"Zhang Tingjia reports dangerous kernel operations through\
+        \ the AcFilter64 minifilter interface and requires administrative access to its communication\
+        \ port. The linked researcher artifact matches version 2.0.1.7; the other three samples lack exact-sample\
+        \ vulnerability evidence and remain context-only research. Runtime behavior has not been independently\
+        \ reproduced here.\"\n  Usecase: \"Assess exposure to the exactly attributed driver sample and\
+        \ prioritize defensive remediation.\"\n  Privileges: \"Administrative access to the communication\
+        \ port is required by the cited report.\"\n  OperatingSystem: \"Windows 10, Windows 11\"\nResources:\n\
+        \    - https://github.com/hax0r31337/vuln-driver-acfilter64/blob/a283e92949d5843eac2960acee303e9f4870f414/AcFilter64.sys\n\
+        \    - 'https://github.com/hax0r31337/vuln-driver-acfilter64'\nAcknowledgement:\n    Person: 'Zhang\
+        \ Tingjia'\n    Handle: '@hax0r31337'\nDetection: []\nKnownVulnerableSamples:\n-   Filename: AcFilter64.sys\n\
+        \    MD5: e6630341799ba1a97ebd79592daa45ed\n    SHA1: 01c2163a7d1037eacb334398d4b20e78d58fa1f1\n\
+        \    SHA256: b8228fa1995bef013cf4686f1cb25c02a3d5b5e82110d86b47f46755472d1db7\n    Signature:\n\
+        \        - 'NetEase (Hangzhou) Network Co., Ltd'\n        - 'DigiCert Trusted G4 Code Signing\
+        \ RSA4096 SHA384 2021 CA1'\n        - 'Microsoft Windows Hardware Compatibility Publisher'\n \
+        \       - 'Microsoft Windows Third Party Component CA 2014'\n    Date: '03:24 AM 04/14/2026'\n\
+        \    Publisher: NetEase (Hangzhou) Network Co., Ltd\n    Company: Netease\n    Description: Netease\
+        \ AcFilter\n    Product: Netease AcFilter\n    ProductVersion: main.86ae06a\n    FileVersion:\
+        \ 2.0.1.7\n    MachineType: AMD64\n    OriginalFilename: AcFilter\n    Authentihash:\n       \
+        \ MD5: 24d7afef0a9d1eba508be0b05fac1f6b\n        SHA1: 36c3a83931992ebfefa8aa09360ef24d78c913c3\n\
+        \        SHA256: 61adef19ec313c520963ec1bb6b9dc2f62df95ac7b50c380e8d5edd69ad679ff\n    InternalName:\
+        \ AcFilter\n    Copyright: (C) 2025 Netease Company. All rights reserved.\n    Imports:\n    \
+        \    - ntoskrnl.exe\n        - HAL.dll\n    ExportedFunctions: ''\n    PDBPath: ''\n-   Filename:\
+        \ AcFilter64.sys\n    MD5: 2c14c90437db69567ae223c062d67062\n    SHA1: 6aef925646da27914d9bc3af8fac689c80a88c67\n\
+        \    SHA256: 64939e21c785d6a552162433e1d08bcb3d611a88b67d20660f23a9e7b80e1581\n    DetectionScope:\
+        \ context-only\n    ContextReason: \"Exact-sample vulnerable behavior is not established by the\
+        \ cited report; retained for research only.\"\n    Signature:\n        - 'NetEase (Hangzhou) Network\
+        \ Co., Ltd'\n        - 'DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1'\n        - 'Microsoft\
+        \ Windows Hardware Compatibility Publisher'\n        - 'Microsoft Windows Third Party Component\
+        \ CA 2014'\n    Date: '08:19 AM 05/17/2024'\n    Publisher: NetEase (Hangzhou) Network Co., Ltd\n\
+        \    Company: Netease\n    Description: Netease AcFilter\n    Product: Netease AcFilter\n    ProductVersion:\
+        \ 4.1-23-g0b58199\n    FileVersion: 0b58199\n    MachineType: AMD64\n    OriginalFilename: AcFilter\n\
+        \    Authentihash:\n        MD5: 2b583fa54210199caf77626897fcb0fa\n        SHA1: 95790dffa8e6eb61e1bf143dd7dc32a7dc08b648\n\
+        \        SHA256: 8899c5f630ce77f57f19cb9334589e6bb584ad7979cc3c2cb2546ce6301205ff\n    InternalName:\
+        \ AcFilter\n    Copyright: (C) 2024 Netease Company. All rights reserved.\n    Imports:\n    \
+        \    - ntoskrnl.exe\n        - HAL.dll\n    ExportedFunctions: ''\n    PDBPath: ''\n-   Filename:\
+        \ AcFilter64.sys\n    MD5: b4e96a43c7cbdadb634de18970c4e1d2\n    SHA1: da1df1f9d3f9059bae44566ff930ba89effbfc28\n\
+        \    SHA256: 6c2ef9f6ad0032f01d352b52d1a682b8d6d2cca0265ed6e949fde1be101616f7\n    DetectionScope:\
+        \ context-only\n    ContextReason: \"Exact-sample vulnerable behavior is not established by the\
+        \ cited report; retained for research only.\"\n    Signature:\n        - 'NetEase (Hangzhou) Network\
+        \ Co., Ltd'\n        - 'DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1'\n        - 'Microsoft\
+        \ Windows Hardware Compatibility Publisher'\n        - 'Microsoft Windows Third Party Component\
+        \ CA 2014'\n    Date: '03:42 AM 05/16/2025'\n    Publisher: NetEase (Hangzhou) Network Co., Ltd\n\
+        \    Company: Netease\n    Description: Netease AcFilter\n    Product: Netease AcFilter\n    ProductVersion:\
+        \ 6_1-3-gad85c75\n    FileVersion: 2025.05.16.114105\n    MachineType: AMD64\n    OriginalFilename:\
+        \ AcFilter\n    Authentihash:\n        MD5: a4cc9c660bda4f00bd855552af23d311\n        SHA1: fc62489911c2099fbb70abf9d8e053a88a965bc4\n\
+        \        SHA256: 620948754b1c31fe461f6e1a93c508cda25958e612f64fc3ad61b344fae89565\n    InternalName:\
+        \ AcFilter\n    Copyright: (C) 2025 Netease Company. All rights reserved.\n    Imports:\n    \
+        \    - ntoskrnl.exe\n        - HAL.dll\n    ExportedFunctions: ''\n    PDBPath: ''\n-   Filename:\
+        \ AcFilter64.sys\n    MD5: 73e311b7eeb6224ceabca4c8f9629032\n    SHA1: c5f512652d689300904e6d588864ccd84977a4a9\n\
+        \    SHA256: 52ab9eb6279e2676045d78ab4a50c3ac1f2e8f038cb789ad1224f7d57c30d5c5\n    DetectionScope:\
+        \ context-only\n    ContextReason: \"Exact-sample vulnerable behavior is not established by the\
+        \ cited report; retained for research only.\"\n    Signature:\n        - 'NetEase (Hangzhou) Network\
+        \ Co., Ltd'\n        - 'DigiCert Trusted G4 Code Signing RSA4096 SHA384 2021 CA1'\n        - 'Microsoft\
+        \ Windows Hardware Compatibility Publisher'\n        - 'Microsoft Windows Third Party Component\
+        \ CA 2014'\n    Date: '05:20 AM 08/15/2025'\n    Publisher: NetEase (Hangzhou) Network Co., Ltd\n\
+        \    Company: Netease\n    Description: Netease AcFilter\n    Product: Netease AcFilter\n    ProductVersion:\
+        \ dev_7.75da96a\n    FileVersion: 7.75da96a\n    MachineType: AMD64\n    OriginalFilename: AcFilter\n\
+        \    Authentihash:\n        MD5: 7406f403d06998028a7bfd766d5b31d5\n        SHA1: 47312f5e0233a60ff13dd2df5b70287e124d9984\n\
+        \        SHA256: 42b68cf0eddc730ce776668559fb5c61f006d9cf6090c47002dc75625994c553\n    InternalName:\
+        \ AcFilter\n    Copyright: (C) 2025 Netease Company. All rights reserved.\n    Imports:\n    \
+        \    - ntoskrnl.exe\n        - HAL.dll\n    ExportedFunctions: ''\n    PDBPath: ''\n"
+    upstream_url: https://www.loldrivers.io
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
+enrichment:
+  capabilities:
+  - value: defense-evasion
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  - value: privilege-escalation
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  phases:
+  - value: defense-evasion
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  - value: privilege-escalation
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: keyword/default classification from complete Commands[0] usecase/description
+    confidence:
+      level: low
+  privilege_required:
+    value: admin
+    provenance:
+      type: heuristic
+      source: LOLDrivers
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+      note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
+    confidence:
+      level: low
+_meta:
+  schema_version: 1
+  generated_by: loldex-projection
+  projected_at: '2026-12-14'
+  source_hashes:
+    LOLDrivers: sha256:8a938562bb53f31d5e3338d1360bdeeda114963b50bb86cc937ff33699b63a4e

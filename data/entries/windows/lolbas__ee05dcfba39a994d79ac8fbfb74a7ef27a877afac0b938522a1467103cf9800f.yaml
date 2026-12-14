@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1127
 opsec:
@@ -63,7 +63,7 @@ source_data:
       document_sha256: sha256:7cd75bc3bba70bc73af272a66043ee7678d3e0a996b6cd501cb4f02a84ec2fcd
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Ttdinject/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -100,6 +100,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:1f410ea80588f82f9ad13256a5ce7527f84b7279f99f6bd793067b1a211c0263

@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1003
 opsec:
@@ -57,7 +57,7 @@ source_data:
       document_sha256: sha256:f1f944b5ee6435065dd3d1117cdbb86102b4ba70b12ec7a26832cb6226840cba
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Rpcping/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: credential-access
@@ -94,6 +94,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:82d8a5cf2a2b1df100f63fbd8919263f4acf66f8e083322c34701d49ef8b9118

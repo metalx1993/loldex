@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1564.004
 opsec:
@@ -70,7 +70,7 @@ source_data:
       document_sha256: sha256:d60fb20af020dd1eaf1d87011dc559f22bcc0ef3a786c7b12b5a235f3c15e26c
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Makecab/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: defense-evasion
@@ -107,6 +107,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:3ccb0a1d8119802f7f82bf21eebe8cd869b4cccd6237c60fc5223aecf15c37de

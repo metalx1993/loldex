@@ -12,7 +12,7 @@ sources:
   upstream_url: https://lolbas-project.github.io
   license: GPL-3.0
   upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-  last_synced: '2026-12-07'
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1218
 opsec:
@@ -50,7 +50,7 @@ source_data:
       document_sha256: sha256:b5d7ba3219f9ffc2f8213a9f8ee18f711d491efa29162eeb446cfe572c7bb282
     upstream_url: https://lolbas-project.github.io/lolbas/Binaries/Wab/
     upstream_version: 16bf05020c6fb93d37c8fce085508c7eb677c25f
-    last_synced: '2026-12-07'
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: command-execution
@@ -87,6 +87,6 @@ enrichment:
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
     LOLBAS: sha256:f6112d4f21c1568ee18352e7e539eabc74988e2978c280c86cfd83de6ab1d70f

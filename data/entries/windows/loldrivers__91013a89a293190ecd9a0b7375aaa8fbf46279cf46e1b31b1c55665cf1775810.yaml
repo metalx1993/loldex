@@ -11,8 +11,8 @@ sources:
 - project: LOLDrivers
   upstream_url: https://www.loldrivers.io
   license: MIT
-  upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-  last_synced: '2026-12-07'
+  upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+  last_synced: '2026-12-14'
 attack_techniques:
 - T1068
 opsec:
@@ -298,6 +298,12 @@ driver_detail:
         Version: 1
     Imphash: 506a31d768aec26b297c45b50026c820
     LoadsDespiteHVCI: 'TRUE'
+  - Filename: DBUtilDrv2.sys
+    FileVersion: '2.6'
+    SHA256: 4720b202c4e6dd919222fe7b1f458705c0ed1ccc17ec4ba72a31eef8559b87c7
+    Description: Dell identifies this exact affected file in DSA-2021-152 (CVE-2021-36276). Report-attributed
+      raw hash only. No specimen or Authenticode digest was independently verified.
+    Source: https://www.dell.com/support/kbdoc/en-us/000190106/additional-information-regarding-dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver
   sha256: 2e6b339597a89e875f175023ed952aaac64e9d20d457bbc07acf1586e7fe2df8
   command_metadata:
   - Command: sc.exe create DBUtilDrv2.sys binPath=C:\windows\temp\DBUtilDrv2.sys type=kernel && sc.exe
@@ -317,6 +323,8 @@ references:
 - https://www.rapid7.com/blog/post/2021/12/13/driver-based-attacks-past-and-present/
 - https://www.bleepingcomputer.com/news/security/dell-driver-fix-still-allows-windows-kernel-level-attacks/
 - https://www.rapid7.com/db/modules/post/windows/manage/dell_memory_protect/
+- https://www.dell.com/support/kbdoc/en-us/000190105/dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver
+- https://www.dell.com/support/kbdoc/en-us/000190106/additional-information-regarding-dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver
 tags:
 - windows
 - driver
@@ -338,8 +346,9 @@ source_data:
         \ admin privileges.\n  OperatingSystem: Windows 10\n  Privileges: kernel\n  Usecase: Elevate privileges\n\
         Resources:\n- https://github.com/jbaines-r7/dellicious\n- https://www.rapid7.com/blog/post/2021/12/13/driver-based-attacks-past-and-present/\n\
         - https://www.bleepingcomputer.com/news/security/dell-driver-fix-still-allows-windows-kernel-level-attacks/\n\
-        - https://www.rapid7.com/db/modules/post/windows/manage/dell_memory_protect/\nDetection:\n- type:\
-        \ yara_signature\n  value: https://github.com/magicsword-io/LOLDrivers/blob/main/detections/yara/71fe5af0f1564dc187eea8d59c0fbc897712afa07d18316d2080330ba17cf009.yara\n\
+        - https://www.rapid7.com/db/modules/post/windows/manage/dell_memory_protect/\n- https://www.dell.com/support/kbdoc/en-us/000190105/dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver\n\
+        - https://www.dell.com/support/kbdoc/en-us/000190106/additional-information-regarding-dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver\n\
+        Detection:\n- type: yara_signature\n  value: https://github.com/magicsword-io/LOLDrivers/blob/main/detections/yara/71fe5af0f1564dc187eea8d59c0fbc897712afa07d18316d2080330ba17cf009.yara\n\
         - type: sigma_hash\n  value: https://github.com/magicsword-io/LOLDrivers/blob/main/detections/sigma/driver_load_win_vuln_drivers.yml\n\
         - type: sigma_names\n  value: https://github.com/magicsword-io/LOLDrivers/blob/main/detections/sigma/driver_load_win_vuln_drivers_names.yml\n\
         - type: sysmon_hash_detect\n  value: https://github.com/magicsword-io/LOLDrivers/blob/main/detections/sysmon/sysmon_config_vulnerable_hashes.xml\n\
@@ -435,17 +444,20 @@ source_data:
         \    Signer:\n    - SerialNumber: 33000000b5213fca1e4aa03de40000000000b5\n      Issuer: C=US,\
         \ ST=Washington, L=Redmond, O=Microsoft Corporation, CN=Microsoft\n        Windows Third Party\
         \ Component CA 2012\n      Version: 1\n  Imphash: 506a31d768aec26b297c45b50026c820\n  LoadsDespiteHVCI:\
-        \ 'TRUE'\n"
+        \ 'TRUE'\n- Filename: DBUtilDrv2.sys\n  FileVersion: '2.6'\n  SHA256: 4720b202c4e6dd919222fe7b1f458705c0ed1ccc17ec4ba72a31eef8559b87c7\n\
+        \  Description: Dell identifies this exact affected file in DSA-2021-152 (CVE-2021-36276).\n \
+        \   Report-attributed raw hash only. No specimen or Authenticode digest was independently verified.\n\
+        \  Source: https://www.dell.com/support/kbdoc/en-us/000190106/additional-information-regarding-dsa-2021-152-dell-client-platform-security-update-for-an-insufficient-access-control-vulnerability-in-the-dell-dbutildrv2-sys-driver\n"
     upstream_url: https://www.loldrivers.io
-    upstream_version: 39c70ca64ae9b66650e2c50e011eec6f7354e9cf
-    last_synced: '2026-12-07'
+    upstream_version: 1c30dbea02b2ab130f4d80740a1a8eb78690adc9
+    last_synced: '2026-12-14'
 enrichment:
   capabilities:
   - value: privilege-escalation
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -454,7 +466,7 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: keyword/default classification from complete Commands[0] usecase/description
     confidence:
       level: low
@@ -463,7 +475,7 @@ enrichment:
     provenance:
       type: upstream
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
     confidence:
       level: high
   privilege_required:
@@ -471,13 +483,13 @@ enrichment:
     provenance:
       type: heuristic
       source: LOLDrivers
-      adapter: loldrivers@39c70ca64ae9b66650e2c50e011eec6f7354e9cf
+      adapter: loldrivers@1c30dbea02b2ab130f4d80740a1a8eb78690adc9
       note: 'complete command set: kernel/system privilege in any record -> system; otherwise admin'
     confidence:
       level: low
 _meta:
   schema_version: 1
   generated_by: loldex-projection
-  projected_at: '2026-12-07'
+  projected_at: '2026-12-14'
   source_hashes:
-    LOLDrivers: sha256:58db378f2a52250f45aa0889e8fd50c42f986da48be89378ebc29a03abde412f
+    LOLDrivers: sha256:537170ccafb6a126c6c575307eb2f151354e0c5866b7927e8eb7c9c1c30c317a
